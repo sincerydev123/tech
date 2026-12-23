@@ -1,0 +1,17 @@
+Downloads (each ZIP works without internet after download)
+
+Tool 1 - program and user manuals:
+https://github.com/sincerydev123/tech/releases/download/tool-1-1.5.0/tool-1-1.5.0-program.zip
+Tool 1 - source, dependencies, Node.js installers and developer manual:
+https://github.com/sincerydev123/tech/releases/download/tool-1-source-1.5.0/tool-1-1.5.0-source.zip
+
+Tool 2 - program and user manuals:
+https://github.com/sincerydev123/tech/releases/download/tool-2-1.5.0/tool-2-1.5.0-program.zip
+Tool 2 - source, dependencies, Node.js installers and developer manual:
+https://github.com/sincerydev123/tech/releases/download/tool-2-source-1.5.0/tool-2-1.5.0-source.zip
+
+Tool 3 - program and user manuals:
+https://github.com/sincerydev123/tech/releases/download/tool-3-1.5.0/tool-3-1.5.0-program.zip
+Tool 3 - source, dependencies, Node.js installers and developer manual:
+https://github.com/sincerydev123/tech/releases/download/tool-3-source-1.5.0/tool-3-1.5.0-source.zip
+
