@@ -1,0 +1,1 @@
+{"name":"music-manuals","version":"1.5.0","private":true,"description":"Makes the manuals (PDF and DOCX)","dependencies":{"docx":"^9.19.0"}}

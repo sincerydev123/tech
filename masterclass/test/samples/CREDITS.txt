@@ -1,0 +1,6 @@
+Sample lessons for the tests (node test/app.js, test/knob.js, test/tips.js) and for the manual pictures (guides/pictures.js).
+Another folder can be chosen with the variable MEDIA.
+
+clip.mp4         Big Buck Bunny, (c) copyright 2008 Blender Foundation, licence Creative Commons Attribution 3.0. A short excerpt.
+lesson.m4a       Spoken sentences from the FLEURS speech collection by Google, licence Creative Commons Attribution 4.0.
+Left hand.png, Handout.pdf, Bowing variants.docx, not a video.mp4   made for these tests.

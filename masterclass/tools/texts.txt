@@ -1,0 +1,269 @@
+# key | English | Chinese | Russian. Run "npm run texts" to write the three files in Languages.
+app.name | Masterclass | 大师课堂 | Мастер-класс
+language | English | 中文 | Русский
+language.code | en | zh | ru
+settings | Settings | 设置 | Настройки
+help | Help | 帮助 | Справка
+done | Done | 完成 | Готово
+cancel | Cancel | 取消 | Отмена
+delete | Delete | 删除 | Удалить
+error | Something went wrong: | 出现错误： | Произошла ошибка:
+saved | Saved: {f} | 已保存：{f} | Сохранено: {f}
+set.language | Language | 语言 | Язык
+set.langhint | Add a language: save the language file, translate it in Notepad, then load it here. | 添加语言：保存语言文件，用记事本翻译，然后在此载入。 | Чтобы добавить язык, сохраните языковой файл, переведите его в Блокноте и загрузите здесь.
+set.langsave | Save language file | 保存语言文件 | Сохранить языковой файл
+set.langadd | Load language file | 载入语言文件 | Загрузить языковой файл
+set.langdrop | Remove this language | 移除此语言 | Удалить этот язык
+set.langok | {x}: {a} of {b} texts are translated. | {x}：已翻译 {a} / {b} 条文本。 | {x}: переведено текстов: {a} из {b}.
+set.langmarks | These lines need the same words in braces as the English text: {x} | 以下各行花括号中的词必须与英文一致：{x} | В этих строках слова в скобках должны совпадать с английскими: {x}
+set.langen | The file still says "language = English". Write the name of your language there, for example Français. | 文件中仍是“language = English”。请在此处填写您的语言名称，例如 Français。 | В файле всё ещё указано «language = English». Впишите туда название своего языка, например Français.
+set.langbad | This is not a language file of this program. | 这不是本程序的语言文件。 | Это не языковой файл этой программы.
+set.look | Appearance | 外观 | Оформление
+off | Off | 关 | Выкл
+on | On | 开 | Вкл
+set.classic | Classic | 经典 | Классика
+set.modern | Modern | 现代 | Современный
+set.fx | Sound effects | 音效 | Звуковые эффекты
+set.fxhint | Short clicks for keys and answers. | 按键和作答时的短促提示音。 | Короткие щелчки при нажатиях и ответах.
+set.music | Background music | 背景音乐 | Фоновая музыка
+set.musicnone | No music yet. Add your own files. | 尚无音乐，请添加您自己的文件。 | Музыки пока нет. Добавьте свои файлы.
+set.musicadd | Add music files | 添加音乐文件 | Добавить файлы с музыкой
+set.musichint | It is silent while a lesson is open. | 打开课程内容时自动静音。 | Молчит, пока открыт урок.
+set.musicok | Music files added: {n} | 已添加音乐文件：{n} | Добавлено файлов: {n}
+set.musicbad | These files cannot be played: {x} | 以下文件无法播放：{x} | Эти файлы не воспроизводятся: {x}
+set.calm | Less movement | 减少动画 | Меньше движения
+set.calmhint | Turns off moving strings and lights. | 关闭琴弦和灯光动画。 | Отключает движение струн и света.
+set.lesson | Lesson volume | 课程音量 | Громкость урока
+set.volume | Volume | 音量 | Громкость
+set.local | Everything stays on this computer. | 所有数据都保存在这台电脑上。 | Все данные остаются на этом компьютере.
+prof.add | Add | 添加 | Добавить
+save | Save | 保存 | Сохранить
+open | Open | 打开 | Открыть
+back | Back | 上一题 | Назад
+next | Next | 下一题 | Далее
+rename | Rename | 重命名 | Переименовать
+up | Move up | 上移 | Выше
+down | Move down | 下移 | Ниже
+all | All | 全部 | Все
+none | Nothing here yet | 暂无内容 | Пока ничего нет
+title | Title | 标题 | Название
+about | Description | 说明 | Описание
+min | {n} min | {n} 分钟 | {n} мин
+hour | {n} h | {n} 小时 | {n} ч
+until | Open until {d} | 有效期至 {d} | Доступ до {d}
+page | Page {n} | 第 {n} 页 | Стр. {n}
+pages | {n} p. | {n} 页 | {n} стр.
+play | Play | 播放 | Играть
+pause | Pause | 暂停 | Пауза
+stop | Stop | 停止 | Стоп
+position | Position | 播放位置 | Позиция
+speed | Speed | 速度 | Скорость
+full | Full screen | 全屏 | Во весь экран
+fit | Fit | 适合窗口 | По размеру
+turn | Rotate | 旋转 | Повернуть
+zoom.in | Zoom in | 放大 | Увеличить
+zoom.out | Zoom out | 缩小 | Уменьшить
+page.prev | Previous page | 上一页 | Предыдущая страница
+page.next | Next page | 下一页 | Следующая страница
+frame.back | One picture back | 后退一帧 | Кадр назад
+frame.fwd | One picture forward | 前进一帧 | Кадр вперёд
+loop.a | Start of the repeated passage | 循环起点 | Начало повтора
+loop.b | End of the repeated passage | 循环终点 | Конец повтора
+loop.off | Stop repeating | 取消循环 | Отключить повтор
+img.hint | Mouse wheel: zoom. Drag: move. | 滚轮缩放，拖动移动。 | Колесо: масштаб. Перетаскивание: сдвиг.
+mirror | Mirror | 镜子 | Зеркало
+mirror.hint | Shows your camera next to the lesson. Nothing is recorded. | 在课程旁显示您的摄像头画面，不会录制。 | Показывает вашу камеру рядом с уроком. Запись не ведётся.
+mirror.no | No camera was found. | 未找到摄像头。 | Камера не найдена.
+subs | Subtitles | 字幕 | Субтитры
+subs.none | No subtitles for this item. | 此资料没有字幕。 | Для этого материала нет субтитров.
+tab.out | Outline | 大纲 | План
+tab.sub | Text | 文字稿 | Текст
+tab.nts | Notes | 笔记 | Заметки
+note.new | New note at this place | 在此处添加笔记 | Новая заметка к этому месту
+note.none | No notes yet. | 还没有笔记。 | Заметок пока нет.
+note.pdf | Save notes as PDF | 笔记存为 PDF | Заметки в PDF
+password | Password | 密码 | Пароль
+signin | Sign in | 登录 | Войти
+signout | Sign out | 退出登录 | Выйти
+pw.new | New password (at least 8 characters) | 新密码（至少 8 个字符） | Новый пароль (не менее 8 знаков)
+pw.again | Repeat the password | 再次输入密码 | Повторите пароль
+pw.differ | The two passwords are different. | 两次输入的密码不一致。 | Пароли не совпадают.
+forgot | Forgot password | 忘记密码 | Забыли пароль
+forgot.text | Enter the recovery key that you saved when you set up the program, and choose a new password. | 请输入初次设置时保存的恢复密钥，并设置新密码。 | Введите ключ восстановления, сохранённый при первой настройке, и новый пароль.
+rec.title | Recovery key | 恢复密钥 | Ключ восстановления
+rec.text | First save this key as a PDF file. Keep it in a safe place, not on this computer. If you forget your password, only this key can open your lessons. Nobody else can restore them. | 请先将此密钥存为 PDF 文件，并保存在本机以外的安全位置。忘记密码时，只有它能打开您的课程，任何人都无法代为恢复。 | Сначала сохраните этот ключ в PDF. Храните его в надёжном месте, не на этом компьютере. Если вы забудете пароль, только он откроет ваши уроки. Больше никто не сможет их восстановить.
+rec.print | Save as PDF | 存为 PDF | Сохранить в PDF
+rec.done | I have saved it | 我已保存 | Ключ сохранён
+room.tea | Teacher | 教师 | Преподаватель
+room.stu | Student | 学生 | Студент
+room.imp | Open course file | 打开课程文件 | Открыть файл курса
+room.home | Foyer | 大厅 | Фойе
+room.lib | Courses | 课程 | Курсы
+room.les | Lesson | 课堂 | Урок
+room.nts | Notes | 笔记 | Заметки
+room.find | Search | 搜索 | Поиск
+room.desk | Desk | 备课台 | Рабочий стол
+room.stus | Students | 学生管理 | Студенты
+room.res | Results | 学习情况 | Результаты
+room.my | My progress | 我的进度 | Мои успехи
+tea.title | Teacher sign-in | 教师登录 | Вход преподавателя
+tea.text | Your lessons are encrypted. The password opens them. | 课程文件已加密，需用密码打开。 | Уроки зашифрованы. Пароль их открывает.
+new.title | Set up the teacher's library | 建立教师资料库 | Создание библиотеки преподавателя
+new.text | Choose a password. All lesson files are encrypted with it on this computer. Students need no password: they use the code you give them. | 请设置密码，本机上的所有课程文件都将据此加密。学生无需密码，使用您发放的学习码即可。 | Придумайте пароль. Все файлы уроков на этом компьютере шифруются с его помощью. Студентам пароль не нужен: они входят по вашему коду.
+new.go | Create library | 建立资料库 | Создать библиотеку
+stu.title | Student sign-in | 学生登录 | Вход студента
+stu.text | Enter the personal code you received from your teacher. | 请输入老师发给您的个人学习码。 | Введите личный код, полученный от преподавателя.
+stu.none | First open the course file from your teacher, then enter your personal code. | 请先打开老师提供的课程文件，再输入个人学习码。 | Сначала откройте файл курса от преподавателя, затем введите личный код.
+stu.code | Personal code | 个人学习码 | Личный код
+imp.title | Open a course file | 打开课程文件 | Открыть файл курса
+imp.text | Choose the .mclass file from your teacher, for example on a USB stick. The course is copied to this computer and stays encrypted. | 请选择老师提供的 .mclass 文件（例如在 U 盘中）。课程会复制到本机并保持加密。 | Выберите файл .mclass от преподавателя, например на флешке. Курс копируется на этот компьютер и остаётся зашифрованным.
+imp.go | Choose file | 选择文件 | Выбрать файл
+imp.done | The course is ready. | 课程已就绪。 | Курс готов.
+home.cont | Continue your study | 继续学习 | Продолжить занятия
+home.hello | Welcome | 欢迎 | Добро пожаловать
+home.open | Open lesson | 进入课堂 | Открыть урок
+home.empty | Create your first course | 创建您的第一门课程 | Создайте первый курс
+home.wait | Open a course file from your teacher | 请打开老师提供的课程文件 | Откройте файл курса от преподавателя
+home.yours | Your courses | 您的课程 | Ваши курсы
+home.progress | Progress | 学习进度 | Успехи
+n.students | Students: {n} | 学生 {n} 名 | Студентов: {n}
+n.parts | Chapters: {a}, items: {b} | {a} 章，{b} 份资料 | Глав: {a}, материалов: {b}
+broken | This course is damaged | 课程文件已损坏 | Курс повреждён
+course.new | New course | 新建课程 | Новый курс
+course.edit | Course details | 课程信息 | Данные курса
+course.del | Delete the course {n}? | 删除课程“{n}”？ | Удалить курс «{n}»?
+course.delhint | All its files, students and results on this computer will be deleted. This cannot be undone. | 本机上该课程的所有文件、学生和学习记录都将删除，且无法恢复。 | Все файлы, студенты и результаты этого курса на компьютере будут удалены. Отменить это нельзя.
+instrument | Instrument or subject | 乐器或科目 | Инструмент или предмет
+author | Teacher | 授课教师 | Преподаватель
+chapter | Chapter | 章 | Глава
+section | Section | 节 | Раздел
+chap.prev | Previous chapter | 上一章 | Предыдущая глава
+chap.next | Next chapter | 下一章 | Следующая глава
+les.none | This course has no lessons yet. | 该课程还没有内容。 | В этом курсе пока нет уроков.
+locked | Finish the previous section first. | 请先完成上一节。 | Сначала завершите предыдущий раздел.
+locked.short | closed | 未开放 | закрыто
+lock | Open in order | 按顺序开放 | Открывать по порядку
+lock.hint | Students can open this section only after the previous one is finished and its quiz is passed. | 学生完成上一节并通过测验后才能打开本节。 | Студенты откроют раздел только после завершения предыдущего и сдачи теста.
+lock.on | Opens after the previous section is finished and its quiz is passed. | 完成上一节并通过测验后开放。 | Откроется после завершения предыдущего раздела и сдачи теста.
+desk.add | Add files | 添加文件 | Добавить файлы
+desk.files | Lesson files | 课程文件 | Файлы урока
+desk.check | Checking | 正在检查 | Проверка
+desk.bad | Some files were not added | 部分文件未能添加 | Некоторые файлы не добавлены
+desk.about | Videos, sound, pictures, PDF and Word files | 视频、音频、图片、PDF 和 Word 文件 | Видео, звук, изображения, PDF и Word
+desk.empty | Add videos, sound recordings, pictures, PDF or Word files. They are encrypted while they are copied. | 可添加视频、录音、图片、PDF 或 Word 文件，复制时即自动加密。 | Добавьте видео, звукозаписи, изображения, PDF или Word. Они шифруются при копировании.
+desk.note | Files can be viewed and deleted, but not taken out again. Keep your own originals. | 文件只能查看和删除，无法再导出。请自行保留原件。 | Файлы можно смотреть и удалять, но не извлечь обратно. Храните свои оригиналы.
+desk.pick | Choose or add a section. | 请选择或添加一节。 | Выберите или добавьте раздел.
+enc | Encrypted | 已加密 | Зашифровано
+del.q | Delete {n}? | 删除“{n}”？ | Удалить: {n}?
+del.file | The encrypted file will be deleted. This cannot be undone. | 加密文件将被删除，且无法恢复。 | Зашифрованный файл будет удалён. Отменить это нельзя.
+del.files | Encrypted files that will be deleted: {n}. This cannot be undone. | 将删除 {n} 个加密文件，且无法恢复。 | Будет удалено файлов: {n}. Отменить это нельзя.
+quiz | Quiz | 测验 | Тест
+quiz.n | Questions: {n} | {n} 题 | Вопросов: {n}
+quiz.q | Question | 题目 | Вопрос
+quiz.mark | Answers. Mark the right one. | 选项。请标出正确答案。 | Ответы. Отметьте верный.
+quiz.right | Right answer | 正确答案 | Верный ответ
+quiz.more | Add question | 添加题目 | Добавить вопрос
+quiz.del | Delete question | 删除题目 | Удалить вопрос
+quiz.need | Needed to pass | 及格线 | Для сдачи нужно
+quiz.bad | Question {n} needs a text, at least two different answers and a marked right answer. | 第 {n} 题需要题目、至少两个不同的选项和已标出的正确答案。 | В вопросе {n} нужны текст, не менее двух разных ответов и отмеченный верный.
+quiz.fin | Finish | 提交 | Завершить
+quiz.pass | passed | 通过 | сдано
+quiz.fail | not passed, {n}% needed | 未通过，需达到 {n}% | не сдано, нужно {n}%
+sub.make | Add subtitles | 添加字幕 | Добавить субтитры
+sub.ok | Subtitles approved | 字幕已批准 | Субтитры приняты
+sub.review | Check subtitles | 核对字幕 | Проверить субтитры
+sub.edit | Press a time to hear the line. | 点击时间可试听该行。 | Нажмите время, чтобы прослушать строку.
+sub.ins | Add a line after this one | 在此行后添加一行 | Добавить строку после этой
+sub.new | New line | 新的一行 | Новая строка
+sub.keep | Save, keep hidden | 保存但不公开 | Сохранить, не показывать
+sub.approve | Approve for students | 批准给学生 | Показать студентам
+sub.okay | Students can now see the subtitles. | 学生现在可以看到字幕。 | Теперь студенты видят субтитры.
+sub.visible | visible to students | 学生可见 | видны студентам
+sub.hidden | hidden from students | 学生不可见 | скрыты от студентов
+sub.again | Use another file | 换用其他文件 | Взять другой файл
+sub.againhint | The present subtitles and your corrections will be replaced by the file. | 当前字幕及您的修改将被该文件替换。 | Нынешние субтитры и ваши исправления будут заменены файлом.
+sub.nospeech | No lines. | 没有字幕行。 | Строк нет.
+stus.name | Name | 姓名 | Имя
+stus.until | Valid until | 有效期至 | Действует до
+stus.always | no end date | 长期有效 | без срока
+stus.add | Add student | 添加学生 | Добавить студента
+stus.hint | Every student gets a personal code. After a change, export the course file again and give it to the students. | 每位学生都有个人学习码。更改后请重新导出课程文件并发给学生。 | Каждый студент получает личный код. После изменений снова экспортируйте файл курса и раздайте его студентам.
+stus.none | No students yet. | 还没有学生。 | Студентов пока нет.
+stus.cards | Print code cards | 打印学习码卡片 | Карточки с кодами
+stus.export | Export course file | 导出课程文件 | Экспорт файла курса
+stus.date | Change date | 更改日期 | Изменить дату
+stus.datehint | Leave empty for no end date. | 留空表示长期有效。 | Оставьте пустым, чтобы срока не было.
+stus.delhint | The code will not open course files exported from now on. Files already given out stay open until their end date. | 今后导出的课程文件将无法用此学习码打开；已发出的文件在到期前仍可使用。 | Код не откроет файлы курса, экспортированные с этого момента. Уже розданные файлы работают до конца срока.
+res.done | Progress | 进度 | Пройдено
+res.time | Study time | 学习时长 | Время занятий
+res.last | Last active | 最近学习 | Последнее занятие
+res.no | no results yet | 暂无记录 | данных пока нет
+res.import | Read result files | 读取成绩文件 | Загрузить результаты
+res.imported | Results read: {n} | 已读取：{n} | Загружены результаты: {n}
+res.pdf | Save as PDF | 存为 PDF | Сохранить в PDF
+res.heat | Passages replayed most | 重播最多的片段 | Чаще всего повторяют
+res.heathint | High bars show where students go back. Click a picture to open the most replayed place. | 柱形越高，表示学生回看越多。点击可打开回看最多的位置。 | Высокие столбцы показывают, куда студенты возвращаются. Нажмите, чтобы открыть самое повторяемое место.
+res.noheat | No passage has been replayed yet. | 尚无重播记录。 | Повторов пока не было.
+res.peak | {t}, replays: {n} | {t}，重播 {n} 次 | {t}, повторов: {n}
+my.hint | Send your results to your teacher as a small file. Only your teacher can read it. | 可将学习情况存为小文件发给老师，只有老师能读取。 | Передайте результаты преподавателю небольшим файлом. Прочитать его сможет только преподаватель.
+my.send | Save result file | 保存成绩文件 | Сохранить файл результатов
+my.heat | Passages you replayed most | 您重播最多的片段 | Что вы повторяли чаще всего
+find.ph | Search titles, spoken words, documents and notes | 搜索标题、讲解内容、文档和笔记 | Поиск по названиям, речи, документам и заметкам
+find.hint | Type a word. The program also searches what is said in the videos. | 输入关键词，视频中的讲解内容也会被搜索。 | Введите слово. Поиск идёт и по тому, что сказано в видео.
+find.none | Nothing was found. | 未找到结果。 | Ничего не найдено.
+find.go | Find | 查找 | Найти
+in.title | title | 标题 | название
+in.section | section | 章节 | раздел
+in.speech | subtitles | 字幕 | субтитры
+in.doc | document | 文档 | документ
+in.note | note | 笔记 | заметка
+set.library | Lesson files | 课程文件 | Файлы уроков
+set.move | Move to another disk | 移到其他磁盘 | Перенести на другой диск
+set.teacher | Teacher | 教师 | Преподаватель
+set.pw | Change password | 更改密码 | Изменить пароль
+set.pwdone | The password was changed. | 密码已更改。 | Пароль изменён.
+set.share | Allow screen sharing | 允许屏幕共享 | Разрешить показ экрана
+set.sharehint | Normally the window is black or missing in screenshots and recordings. Allow it only while you teach with a projector program. It ends when you sign out. | 截图和录屏时窗口默认为黑色或不显示。仅在使用投屏软件授课时开启，退出登录后自动关闭。 | Обычно окно на снимках и записях экрана чёрное или его нет. Разрешайте показ только на время занятия с трансляцией. После выхода он отключается.
+i.piano | Piano | 钢琴 | Фортепиано
+i.violin | Violin | 小提琴 | Скрипка
+i.viola | Viola | 中提琴 | Альт
+i.cello | Cello | 大提琴 | Виолончель
+i.bass | Double bass | 低音提琴 | Контрабас
+i.guitar | Guitar | 吉他 | Гитара
+i.harp | Harp | 竖琴 | Арфа
+i.flute | Flute | 长笛 | Флейта
+i.oboe | Oboe | 双簧管 | Гобой
+i.clarinet | Clarinet | 单簧管 | Кларнет
+i.bassoon | Bassoon | 大管 | Фагот
+i.saxophone | Saxophone | 萨克斯 | Саксофон
+i.horn | French horn | 圆号 | Валторна
+i.trumpet | Trumpet | 小号 | Труба
+i.trombone | Trombone | 长号 | Тромбон
+i.percussion | Percussion | 打击乐 | Ударные
+i.voice | Voice | 声乐 | Вокал
+i.conducting | Conducting | 指挥 | Дирижирование
+i.theory | Theory and history | 理论与音乐史 | Теория и история
+i.other | Other | 其他 | Другое
+e.wrong | This password or code is not right. | 密码或学习码不正确。 | Неверный пароль или код.
+e.wait | Too many wrong tries. Please wait {n} s. | 错误次数过多，请等待 {n} 秒。 | Слишком много ошибок. Подождите {n} с.
+e.expired | Your access has ended. {d} Please ask your teacher. | 您的使用期限已结束。{d} 请联系老师。 | Срок доступа истёк. {d} Обратитесь к преподавателю.
+e.short | Please use at least 8 characters. | 请至少输入 8 个字符。 | Нужно не менее 8 знаков.
+e.exists | Such a library already exists there. | 该位置已有资料库。 | Там уже есть библиотека.
+e.none | There is no library on this computer yet. | 本机尚未建立资料库。 | На этом компьютере ещё нет библиотеки.
+e.refused | This is not allowed here. | 此处不允许该操作。 | Здесь это не разрешено.
+e.damaged | The file is damaged or is not the right kind. | 文件已损坏或类型不正确。 | Файл повреждён или не того типа.
+e.own | You made this course on this computer. The original stays unchanged. | 该课程就是在本机上创建的，原件保持不变。 | Этот курс создан на этом компьютере. Оригинал остаётся без изменений.
+e.other | These results belong to a course or student that is not in this library. | 这些成绩所属的课程或学生不在本资料库中。 | Эти результаты относятся к курсу или студенту не из этой библиотеки.
+e.empty | There are no results to save yet. | 还没有可保存的成绩。 | Пока нет результатов для сохранения.
+e.busy | Please wait until the present work is finished. | 请等待当前任务完成。 | Дождитесь окончания текущей работы.
+e.changed | The file changed while it was being copied. Please try again. | 复制过程中文件发生了变化，请重试。 | Файл изменился во время копирования. Попробуйте ещё раз.
+e.full | The disk is full. | 磁盘已满。 | Диск заполнен.
+e.type | This kind of file is not supported. | 不支持此类文件。 | Такой тип файла не поддерживается.
+e.read | The file could not be read. | 无法读取该文件。 | Не удалось прочитать файл.
+e.format | This file cannot be shown. For video please use MP4 with H.264. | 无法显示此文件。视频请使用 H.264 编码的 MP4。 | Этот файл нельзя показать. Для видео используйте MP4 с H.264.
+e.play | This item cannot be played. | 无法播放此资料。 | Этот материал нельзя воспроизвести.
+
+help.find | Find in the help | 在帮助中查找 | Поиск в справке
+help.none | No chapter contains this word. | 没有章节包含该词。 | Ни одна глава не содержит этого слова.
+help.more | The same text, with pictures, is in the user manual (PDF and Word). | 带插图的相同内容见用户手册（PDF 和 Word）。 | Тот же текст с иллюстрациями есть в руководстве пользователя (PDF и Word).
+shield.text | Screen pictures and recordings of the lessons are not allowed. | 不允许对课程截屏或录屏。 | Снимки и запись экрана с уроками не допускаются.

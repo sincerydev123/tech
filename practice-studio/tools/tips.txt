@@ -1,0 +1,115 @@
+# Tooltips: key | English | Chinese | Russian. The program looks for tip.<room or window>.<control>[.<value>], then tip.<control>.
+tip.t.look | View: {x}. Click to change to {y}. | 外观：{x}。点击切换为{y}。 | Оформление: {x}. Нажмите, чтобы переключить на «{y}».
+tip.t.music | Background music: {x}. Click to switch it on or off. Your own music is added in Settings. | 背景音乐：{x}。点击开启或关闭。可在“设置”中添加您自己的音乐。 | Фоновая музыка: {x}. Нажмите, чтобы включить или выключить. Свою музыку можно добавить в настройках.
+tip.t.musicnone | Background music: no music yet. Click to add your own music files in Settings. | 背景音乐：尚无音乐。点击后在“设置”中添加您自己的音乐文件。 | Фоновая музыка: музыки пока нет. Нажмите, чтобы добавить свои файлы в настройках.
+tip.t.fx | Sound effects: {x}. Click to switch the short clicks for keys and answers on or off. | 音效：{x}。点击开启或关闭按键和作答时的提示音。 | Звуковые эффекты: {x}. Нажмите, чтобы включить или выключить щелчки при нажатиях и ответах.
+tip.k.settings | Language, appearance, volume, sound effects and your own background music. | 语言、外观、音量、音效以及您自己的背景音乐。 | Язык, оформление, громкость, звуковые эффекты и ваша фоновая музыка.
+tip.k.help | Explanations of every room, the keys and the AI features. Key F1. | 各房间、快捷键和 AI 功能的说明。快捷键 F1。 | Описание всех разделов, клавиш и функций ИИ. Клавиша F1.
+tip.k.profiles | Change the student, add a new one or delete one. Every student has separate results. | 切换学生、添加或删除学生。每位学生的成绩分开保存。 | Сменить студента, добавить или удалить. У каждого студента свои результаты.
+tip.set.lang | Changes the language of the whole program at once, including the window title. | 立即切换整个程序的语言，包括窗口标题。 | Сразу меняет язык всей программы, включая заголовок окна.
+tip.set.langsave | Saves the texts of this language as language-main.txt, to translate or correct them in Notepad. | 将此语言的文本保存为 language-main.txt，以便在记事本中翻译或修改。 | Сохраняет тексты этого языка в файл language-main.txt, чтобы перевести или исправить их в Блокноте.
+tip.set.langadd | Takes a translated language-main.txt into the program and switches to it. | 载入已翻译的 language-main.txt 并切换到该语言。 | Загружает переведённый файл language-main.txt и включает этот язык.
+tip.set.langdrop | Removes the language that you added. English, Chinese and Russian always stay. | 移除您添加的语言。英文、中文和俄文始终保留。 | Удаляет добавленный вами язык. Английский, китайский и русский остаются всегда.
+tip.set.look.c | Classic: walnut, brass and ivory, like a concert hall. | 经典：胡桃木、黄铜和象牙色，如同音乐厅。 | Классика: орех, латунь и слоновая кость, как в концертном зале.
+tip.set.look.g | Modern: dark glass, brushed metal and light. | 现代：深色玻璃、拉丝金属和灯光。 | Современный: тёмное стекло, матовый металл и свет.
+tip.set.calm | Turns off moving strings and lights. This also helps on slow computers. | 关闭琴弦振动和灯光动画，也有助于在较慢的电脑上运行。 | Отключает движение струн и огней. Помогает и на медленных компьютерах.
+tip.in.volume | Volume of the instruments and exercises. | 乐器和练习的音量。 | Громкость инструментов и упражнений.
+tip.in.a4 | Pitch of A4 for all sounds, from 415 Hz (Baroque) to 446 Hz. | 所有声音的 A4 音高，从 415 Hz（巴洛克）到 446 Hz。 | Высота ля первой октавы для всех звуков: от 415 Гц (барокко) до 446 Гц.
+tip.set.fx | Switches the short clicks for keys and answers on or off. | 开启或关闭按键和作答时的提示音。 | Включает или выключает щелчки при нажатиях и ответах.
+tip.in.fxVol | Volume of the sound effects. | 音效的音量。 | Громкость звуковых эффектов.
+tip.set.music | Switches your background music on or off. | 开启或关闭您的背景音乐。 | Включает или выключает вашу фоновую музыку.
+tip.in.musicVol | Volume of the background music. | 背景音乐的音量。 | Громкость фоновой музыки.
+tip.set.tune | Plays this piece now. | 立即播放这首乐曲。 | Сыграть эту пьесу сейчас.
+tip.set.tunedrop | Removes this piece from the program. Your original file stays where it was. | 从程序中移除这首乐曲。您的原始文件不受影响。 | Удаляет пьесу из программы. Ваш исходный файл остаётся на месте.
+tip.set.tuneadd | Choose MP3, M4A, AAC, WAV, OGG, OPUS or FLAC files. The program keeps its own copy. | 选择 MP3、M4A、AAC、WAV、OGG、OPUS 或 FLAC 文件。程序会保存一份副本。 | Выберите файлы MP3, M4A, AAC, WAV, OGG, OPUS или FLAC. Программа хранит свою копию.
+tip.close | Closes this window. Key Esc. | 关闭此窗口。快捷键 Esc。 | Закрыть это окно. Клавиша Esc.
+tip.prof.use | Continue as this student. | 以该学生身份继续。 | Продолжить как этот студент.
+tip.prof.del | Deletes this student and all of the student's results. | 删除该学生及其全部成绩。 | Удаляет студента и все его результаты.
+tip.prof.add | Adds a new student with the name in the field. | 用输入框中的姓名添加新学生。 | Добавляет нового студента с именем из поля.
+tip.prof.lang | Language of the program. | 程序语言。 | Язык программы.
+tip.help.topic | Opens this chapter. | 打开本章。 | Открыть эту главу.
+tip.in.hq | Type a word: only the chapters that contain it are listed, and the word is marked. | 输入词语：只列出包含该词的章节，并标出该词。 | Введите слово: останутся только главы, где оно есть, и слово будет выделено.
+tip.logo | Everything stays on this computer. | 所有数据都保存在这台电脑上。 | Все данные остаются на этом компьютере.
+tip.room.home | your practice today, your instrument and what to practise next | 今日练习、您的乐器以及下一步练习建议 | занятия сегодня, ваш инструмент и что упражнять дальше
+tip.room.lib | pieces, your own scores, technical studies and sight-reading | 乐曲、您自己的乐谱、技术练习和视奏 | пьесы, ваши ноты, технические этюды и чтение с листа
+tip.room.co | play into the microphone; the AI coach marks every note and gives advice | 对着麦克风演奏；AI 教练标出每个音并给出建议 | играйте в микрофон: ИИ-тренер отметит каждую ноту и даст советы
+tip.room.pn | falling notes for a digital piano, the mouse or the computer keys | 下落音符，可用电钢琴、鼠标或电脑键盘演奏 | падающие ноты для цифрового пианино, мыши или клавиатуры компьютера
+tip.room.gt | strum a chord; the program hears whether it is clean | 扫一个和弦，程序判断是否干净 | сыграйте аккорд: программа услышит, чистый ли он
+tip.room.or | play your part while the orchestra follows your tempo | 演奏您的声部，乐团跟随您的速度 | играйте свою партию, оркестр следует за вашим темпом
+tip.room.to | tuner, metronome and drone | 调音器、节拍器和持续音 | тюнер, метроном и бурдон
+tip.room.pr | minutes of practice and the results of every piece | 练习时长和每首乐曲的成绩 | минуты занятий и результаты по каждой пьесе
+tip.home.to.co | Opens the coach with the present piece. | 用当前乐曲打开 AI 教练。 | Открыть тренера с текущей пьесой.
+tip.home.to.pn | Opens the piano room. | 打开钢琴房间。 | Открыть раздел «Фортепиано».
+tip.home.to.gt | Opens the guitar room. | 打开吉他房间。 | Открыть раздел «Гитара».
+tip.home.to.or | Opens the orchestra. | 打开乐团。 | Открыть оркестр.
+tip.home.sight | Makes a new sight-reading melody for your instrument and opens it in the coach. | 为您的乐器生成新的视奏旋律并在教练中打开。 | Создать новую мелодию для чтения с листа и открыть её у тренера.
+tip.home.piece | Opens this piece in the coach. | 在教练中打开这首乐曲。 | Открыть эту пьесу у тренера.
+tip.home.ch.inst | Your instrument. Studies and sight-reading are written for it, and the coach expects its range. | 您的乐器。练习曲和视奏会按该乐器编写，教练也会按其音域判断。 | Ваш инструмент. Этюды и чтение с листа пишутся для него, тренер учитывает его диапазон.
+tip.lib.open | Opens this piece. It is shown on the right. | 打开这首乐曲，显示在右侧。 | Открыть пьесу. Она появится справа.
+tip.lib.del | Deletes your own score from the program. Your original file stays. | 从程序中删除您自己的乐谱。原始文件不受影响。 | Удалить вашу партитуру из программы. Исходный файл остаётся.
+tip.lib.file | Opens your own score: MusicXML (.musicxml, .xml, .mxl) or MIDI (.mid) from MuseScore, Sibelius, Finale or Dorico. | 打开您自己的乐谱：MusicXML（.musicxml、.xml、.mxl）或 MIDI（.mid），可来自 MuseScore、Sibelius、Finale 或 Dorico。 | Открыть свои ноты: MusicXML (.musicxml, .xml, .mxl) или MIDI (.mid) из MuseScore, Sibelius, Finale или Dorico.
+tip.lib.hear | Plays the whole piece. Your part is a little louder. | 播放整首乐曲，您的声部稍响一些。 | Сыграть всю пьесу. Ваша партия чуть громче.
+tip.lib.part | The part that you play. | 您演奏的声部。 | Партия, которую вы играете.
+tip.lib.coach | Practise this piece with the AI coach. | 用 AI 教练练习这首乐曲。 | Заниматься этой пьесой с ИИ-тренером.
+tip.lib.piano | Practise this piece in the piano room. | 在钢琴房间练习这首乐曲。 | Заниматься этой пьесой в разделе «Фортепиано».
+tip.lib.orch | Play this piece with the orchestra. | 与乐团合奏这首乐曲。 | Играть эту пьесу с оркестром.
+tip.kind.scale | A scale over the range of your instrument. | 覆盖您乐器音域的音阶。 | Гамма во всём диапазоне вашего инструмента.
+tip.kind.arp | Broken triads up and down. | 上下行分解三和弦。 | Арпеджио трезвучия вверх и вниз.
+tip.kind.thirds | The scale in broken thirds. | 以分解三度进行的音阶。 | Гамма ломаными терциями.
+tip.ch.tonic | The key of the study. | 练习曲的调。 | Тональность этюда.
+tip.lib.mode | Major or minor. | 大调或小调。 | Мажор или минор.
+tip.study | Writes the study for your instrument. | 为您的乐器生成练习曲。 | Написать этюд для вашего инструмента.
+tip.sLevel | Level of the new melody: from simple steps in C major to leaps, accidentals and changing rhythms. | 新旋律的难度：从 C 大调级进到跳进、变音和多变节奏。 | Уровень новой мелодии: от поступенного движения в до мажоре до скачков, альтераций и сложного ритма.
+tip.lib.sight | Makes a new melody that you have never seen. | 生成一段您从未见过的新旋律。 | Создать новую, ещё не виденную мелодию.
+tip.co.ch.part | The part that the coach listens to. | 教练聆听的声部。 | Партия, которую слушает тренер.
+tip.co.ch.from | First bar of the passage. | 片段的第一小节。 | Первый такт отрывка.
+tip.co.ch.to | Last bar of the passage. | 片段的最后一小节。 | Последний такт отрывка.
+tip.co.all | Selects the whole piece. | 选择整首乐曲。 | Выбрать всю пьесу.
+tip.co.in.tempo | Tempo of the recording, in percent of the written tempo. Slow practice first, then faster. | 录音速度，以乐谱速度的百分比表示。先慢练，再加快。 | Темп записи в процентах от указанного в нотах. Сначала медленно, потом быстрее.
+tip.co.metro | Clicks during the whole recording. Use headphones, otherwise the coach hears the clicks. | 录音全程有节拍声。请戴耳机，否则教练会听到节拍声。 | Щелчки во время всей записи. Используйте наушники, иначе тренер услышит щелчки.
+tip.ch.mic | The microphone. The bar below shows the level, and the note that is heard. | 麦克风。下方的条显示音量和听到的音。 | Микрофон. Полоса ниже показывает уровень и услышанную ноту.
+tip.co.rec | Starts the recording after one bar of clicks, or stops it. Key Space. | 一小节预备拍后开始录音，或停止录音。快捷键：空格。 | Начать запись после такта щелчков или остановить её. Клавиша «Пробел».
+tip.co.model | Plays the passage as it is written, at the chosen tempo. | 按所选速度播放乐谱上的片段。 | Сыграть отрывок так, как он записан, в выбранном темпе.
+tip.co.mine | Plays your recording. | 播放您的录音。 | Прослушать вашу запись.
+tip.co.wav | Saves your recording as a WAV file. | 将录音保存为 WAV 文件。 | Сохранить запись в файл WAV.
+tip.co.note | Click a note to see what was heard and to hear that moment of your recording. Arrow keys go through the notes. | 点击音符可查看听到的内容并收听录音中的那一刻。方向键可逐个查看。 | Щёлкните ноту, чтобы увидеть, что услышано, и прослушать этот момент. Стрелки — переход по нотам.
+tip.co.tip | Sets the bars and the tempo that this advice suggests. | 按此建议设置小节和速度。 | Установить такты и темп, которые предлагает этот совет.
+tip.pn.go | Starts or pauses the falling notes. Key Space. | 开始或暂停下落音符。快捷键：空格。 | Запустить или приостановить падающие ноты. Клавиша «Пробел».
+tip.pn.mode.wait | The notes wait until you play the right key. | 音符会等待您按下正确的键。 | Ноты ждут, пока вы не нажмёте нужную клавишу.
+tip.pn.mode.tempo | The notes keep falling in tempo, and your timing is measured. | 音符按速度持续下落，并测量您的节奏准确度。 | Ноты падают в темпе, программа измеряет точность ритма.
+tip.pn.hand.left | You play the left hand; the program plays the right hand. | 您弹左手，程序弹右手。 | Вы играете левой рукой, программа — правой.
+tip.pn.hand.right | You play the right hand; the program plays the left hand. | 您弹右手，程序弹左手。 | Вы играете правой рукой, программа — левой.
+tip.pn.hand.both | You play both hands. | 您弹双手。 | Вы играете обеими руками.
+tip.pn.in.speed | Speed in percent of the written tempo. | 速度，以乐谱速度的百分比表示。 | Скорость в процентах от указанного темпа.
+tip.pn.again | Back to the beginning. | 回到开头。 | В начало.
+tip.gt.mode.one | Practise one chord. | 练习单个和弦。 | Упражнять один аккорд.
+tip.gt.mode.prog | Practise changing chords in a progression. | 练习和声进行中的换和弦。 | Упражнять смену аккордов в последовательности.
+tip.group.open | Chords with open strings, for the first position. | 第一把位的开放弦和弦。 | Аккорды с открытыми струнами в первой позиции.
+tip.group.barre | Barre chords. | 横按和弦。 | Баррэ.
+tip.group.seven | Seventh chords. | 七和弦。 | Септаккорды.
+tip.gt.ch | Shows this chord. Then strum it once into the microphone. | 显示该和弦，然后对着麦克风扫弦一次。 | Показать аккорд. Затем один раз ударьте по струнам у микрофона.
+tip.gt.pr | Practise this progression. The program moves on after every clean chord. | 练习此和声进行。每个干净的和弦之后程序自动前进。 | Упражнять эту последовательность. После каждого чистого аккорда программа идёт дальше.
+tip.gt.weak | A chord that often fails. Click to practise it. | 常出错的和弦，点击练习。 | Аккорд, который часто не получается. Нажмите, чтобы упражнять его.
+tip.gt.hear | Plays the chord as it should sound. Key Space. | 播放和弦应有的声音。快捷键：空格。 | Сыграть аккорд так, как он должен звучать. Клавиша «Пробел».
+tip.or.canon | Opens a piece with several parts. | 打开一首多声部乐曲。 | Открыть пьесу с несколькими партиями.
+tip.or.seat | Click a player to take this part yourself. The others play the rest. | 点击某位乐手即由您演奏该声部，其余声部由乐团演奏。 | Нажмите на музыканта, чтобы играть его партию. Остальные играют прочие.
+tip.or.go | Starts or stops the orchestra. Key Space. | 开始或停止乐团。快捷键：空格。 | Запустить или остановить оркестр. Клавиша «Пробел».
+tip.or.follow.1 | The orchestra listens through the microphone and follows your tempo, also rubato. | 乐团通过麦克风聆听并跟随您的速度，包括自由速度。 | Оркестр слушает через микрофон и следует за вашим темпом, в том числе рубато.
+tip.or.follow.0 | The orchestra plays in a steady tempo, like a metronome. | 乐团以稳定的速度演奏，如同节拍器。 | Оркестр играет в ровном темпе, как метроном.
+tip.or.in.ospeed | Starting tempo in percent of the written tempo. | 起始速度，以乐谱速度的百分比表示。 | Начальный темп в процентах от указанного.
+tip.or.measure | Measures the delay from loudspeaker to microphone. Do it once on every computer, with the loudspeaker on. | 测量从扬声器到麦克风的延迟。每台电脑需在开着扬声器时测一次。 | Измерить задержку от динамика до микрофона. Один раз на каждом компьютере, с включённым динамиком.
+tip.or.mute | Silences this part. | 将该声部静音。 | Заглушить эту партию.
+tip.or.in.vol | Volume of this part. | 该声部的音量。 | Громкость этой партии.
+tip.to.tap | Tap at least three times in your tempo; the metronome takes it. Key T. | 按您的速度至少点按三次，节拍器即采用该速度。快捷键 T。 | Нажмите не меньше трёх раз в своём темпе — метроном его примет. Клавиша T.
+tip.to.metro | Starts or stops the metronome. Key Space. | 开始或停止节拍器。快捷键：空格。 | Запустить или остановить метроном. Клавиша «Пробел».
+tip.to.in.bpm_ | Tempo in beats per minute. | 速度（每分钟拍数）。 | Темп в ударах в минуту.
+tip.to.beats | Beats in a bar. The first one is accented. | 每小节拍数，第一拍为重拍。 | Долей в такте. Первая звучит с акцентом.
+tip.to.sub | Clicks per beat: 2 for eighths, 3 for triplets, 4 for sixteenths. | 每拍的点击数：2 为八分音符，3 为三连音，4 为十六分音符。 | Щелчков на долю: 2 — восьмые, 3 — триоли, 4 — шестнадцатые.
+tip.to.gap | Silent bars: the metronome plays this number of bars, then stays silent for as many. It tests your inner pulse. | 静音小节：节拍器响若干小节，再静音同样小节数，用来检验您内心的节拍感。 | Немые такты: метроном играет столько тактов, потом столько же молчит. Проверка внутреннего пульса.
+tip.to.drone | Starts or stops a held note with its fifth, to tune against. | 开始或停止带五度的持续音，用于对音。 | Включить или выключить выдержанный звук с квинтой для настройки.
+tip.to.in.dm | The note of the drone. | 持续音的音高。 | Высота бурдона.
+tip.pr.pdf | Saves the results of all pieces as a PDF file, for example for your teacher. | 将所有乐曲的成绩保存为 PDF，例如交给老师。 | Сохранить результаты всех пьес в PDF, например для преподавателя.
+tip.pr.sel | Shows the course of the results of this piece. | 显示这首乐曲的成绩变化。 | Показать ход результатов этой пьесы.
+tip.prof.name | Name of a new student, as it appears at the top of the window. | 新学生的姓名，会显示在窗口顶部。 | Имя нового студента, как оно будет показано вверху окна.
+tip.knob.down | One step less. | 减少一档。 | На один шаг меньше.
+tip.knob.up | One step more. | 增加一档。 | На один шаг больше.

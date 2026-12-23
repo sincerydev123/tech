@@ -1,0 +1,274 @@
+# key | English | Chinese | Russian. Run "npm run texts" to write the three files in Languages.
+language | English | 中文 | Русский
+language.code | en | zh | ru
+settings | Settings | 设置 | Настройки
+help | Help | 帮助 | Справка
+done | Done | 完成 | Готово
+cancel | Cancel | 取消 | Отмена
+delete | Delete | 删除 | Удалить
+error | Something went wrong: | 出现错误： | Произошла ошибка:
+points | points | 分 | очков
+saved | Saved: {f} | 已保存：{f} | Сохранено: {f}
+rank.0 | Listener | 聆听者 | Слушатель
+rank.1 | Student | 学生 | Ученик
+rank.2 | Chorister | 合唱队员 | Хорист
+rank.3 | Player | 演奏员 | Исполнитель
+rank.4 | Section leader | 声部长 | Концертмейстер группы
+rank.5 | Concertmaster | 乐团首席 | Концертмейстер оркестра
+rank.6 | Conductor | 指挥 | Дирижёр
+rank.7 | Maestro | 大师 | Маэстро
+set.language | Language | 语言 | Язык
+set.langhint | Add a language: save the language file, translate it in Notepad, then load it here. | 添加语言：保存语言文件，用记事本翻译，然后在此载入。 | Чтобы добавить язык, сохраните языковой файл, переведите его в Блокноте и загрузите здесь.
+set.langsave | Save language file | 保存语言文件 | Сохранить языковой файл
+set.langadd | Load language file | 载入语言文件 | Загрузить языковой файл
+set.langdrop | Remove this language | 移除此语言 | Удалить этот язык
+set.langok | {x}: {a} of {b} texts are translated. | {x}：已翻译 {a} / {b} 条文本。 | {x}: переведено текстов: {a} из {b}.
+set.langmarks | These lines need the same words in braces as the English text: {x} | 以下各行花括号中的词必须与英文一致：{x} | В этих строках слова в скобках должны совпадать с английскими: {x}
+set.langen | The file still says "language = English". Write the name of your language there, for example Français. | 文件中仍是“language = English”。请在此处填写您的语言名称，例如 Français。 | В файле всё ещё указано «language = English». Впишите туда название своего языка, например Français.
+set.langbad | This is not a language file of this program. | 这不是本程序的语言文件。 | Это не языковой файл этой программы.
+set.look | Appearance | 外观 | Оформление
+on | On | 开 | Вкл
+set.classic | Classic | 经典 | Классика
+set.modern | Modern | 现代 | Современный
+set.fx | Sound effects | 音效 | Звуковые эффекты
+set.fxhint | Short clicks for keys and answers. | 按键和作答时的短促提示音。 | Короткие щелчки при нажатиях и ответах.
+set.music | Background music | 背景音乐 | Фоновая музыка
+set.musicnone | No music yet. Add your own files. | 尚无音乐，请添加您自己的文件。 | Музыки пока нет. Добавьте свои файлы.
+set.musicadd | Add music files | 添加音乐文件 | Добавить файлы с музыкой
+set.musichint | Plays in the foyer, the library and in Progress. It is silent while you play or the microphone is on. | 在大厅、曲库和进度页播放；演奏或麦克风开启时自动静音。 | Играет в фойе, библиотеке и в разделе успехов. Молчит, пока вы играете или включён микрофон.
+set.musicok | Music files added: {n} | 已添加音乐文件：{n} | Добавлено файлов: {n}
+set.musicbad | These files cannot be played: {x} | 以下文件无法播放：{x} | Эти файлы не воспроизводятся: {x}
+set.calm | Less movement | 减少动画 | Меньше движения
+set.calmhint | Turns off moving strings and lights. | 关闭琴弦和灯光动画。 | Отключает движение струн и света.
+set.volume | Volume | 音量 | Громкость
+set.a4 | Concert pitch A4 | 标准音 A4 | Строй, ля первой октавы
+set.local | Everything stays on this computer. | 所有数据都保存在这台电脑上。 | Все данные остаются на этом компьютере.
+prof.title | Who is training? | 谁在练习？ | Кто занимается?
+prof.hint | Each student has separate results. They stay on this computer. | 每位学生的成绩分开保存，且只保存在本机。 | Результаты каждого студента хранятся отдельно и только на этом компьютере.
+prof.name | Your name | 您的姓名 | Ваше имя
+prof.add | Add | 添加 | Добавить
+prof.del | Delete {name}? | 删除 {name}？ | Удалить: {name}?
+prof.delhint | All results of this student will be deleted. This cannot be undone. | 该学生的所有成绩都将被删除，且无法恢复。 | Все результаты этого студента будут удалены. Отменить это нельзя.
+level | Level | 级别 | Уровень
+mode | Mode | 调式 | Лад
+sound | Sound | 音色 | Тембр
+tempo | Tempo | 速度 | Темп
+major | major | 大调 | мажор
+minor | minor | 小调 | минор
+start | Start | 开始 | Начать
+replay | Play again | 再听一遍 | Повторить
+right | Right: {x} | 正确：{x} | Верно: {x}
+inst.piano | Piano | 钢琴 | Фортепиано
+inst.violin | Violin | 小提琴 | Скрипка
+inst.cello | Cello | 大提琴 | Виолончель
+inst.flute | Flute | 长笛 | Флейта
+inst.clarinet | Clarinet | 单簧管 | Кларнет
+inst.acoustic_guitar_nylon | Classical guitar | 古典吉他 | Классическая гитара
+inst.choir_aahs | Choir | 合唱 | Хор
+inst.string_ensemble_1 | String orchestra | 弦乐队 | Струнный оркестр
+model.title | Your ear now | 您当前的听力 | Ваш слух сейчас
+model.mastery | Mastery of this level | 本级掌握度 | Освоение уровня
+model.weak | Practise most | 最需练习 | Нужно повторять
+model.start | Answer a few questions. The program will find what you should practise. | 先回答几道题，程序会找出您需要练习的内容。 | Ответьте на несколько вопросов, и программа найдёт, что стоит повторить.
+model.note | AI estimate of your next answer. Questions are chosen so that about three in four are right. | 由 AI 估计您下次答对的可能性。选题目标是约四分之三答对。 | Оценка ИИ: вероятность верного ответа. Вопросы подбираются так, чтобы верными были около трёх из четырёх.
+app.name | Practice Studio | 练琴工作室 | Студия практики
+inst.viola | Viola | 中提琴 | Альт
+inst.contrabass | Double bass | 低音提琴 | Контрабас
+inst.oboe | Oboe | 双簧管 | Гобой
+inst.bassoon | Bassoon | 巴松 | Фагот
+inst.french_horn | Horn | 圆号 | Валторна
+inst.trumpet | Trumpet | 小号 | Труба
+inst.harpsichord | Harpsichord | 羽管键琴 | Клавесин
+room.home | Foyer | 大厅 | Фойе
+room.lib | Library | 乐谱库 | Ноты
+room.co | Coach | AI 教练 | Тренер
+room.pn | Piano | 钢琴 | Фортепиано
+room.gt | Guitar | 吉他 | Гитара
+room.or | Orchestra | 乐团 | Оркестр
+room.to | Tools | 工具 | Инструменты
+room.pr | Progress | 进度 | Успехи
+stop | Stop | 停止 | Стоп
+pause | Pause | 暂停 | Пауза
+hear | Listen | 试听 | Прослушать
+key | Key | 调 | Тональность
+part | Part | 声部 | Партия
+bar | Bar | 小节 | Такт
+sec | s | 秒 | с
+off | Off | 关 | Выкл
+cents | cents | 音分 | центов
+mic | Microphone | 麦克风 | Микрофон
+mic.default | Windows default | Windows 默认设备 | По умолчанию в Windows
+mic.none | No microphone is available. Connect one and allow it in Windows privacy settings. | 没有可用的麦克风。请连接麦克风，并在 Windows 隐私设置中允许使用。 | Микрофон недоступен. Подключите его и разрешите доступ в настройках конфиденциальности Windows.
+mic.lost | The microphone was disconnected. | 麦克风已断开。 | Микрофон отключён.
+home.today | Minutes today | 今日练习分钟 | Минут сегодня
+home.inst | My instrument | 我的乐器 | Мой инструмент
+home.next | Next step | 下一步 | Следующий шаг
+home.weak | {x}: last result {n}. This piece needs you most. | {x}：上次得分 {n}，最需要练习。 | {x}: последний результат {n}. Эта пьеса требует внимания.
+home.first | Start with a short sight-reading exercise. The coach will listen and advise. | 先做一段简短的视奏练习，AI 教练会聆听并给出建议。 | Начните с короткого чтения с листа. Тренер послушает и даст совет.
+home.cont | Continue | 继续 | Продолжить
+home.coach | Open the coach | 打开 AI 教练 | К тренеру
+home.sight | Sight-reading | 视奏练习 | Чтение с листа
+home.orch | Play with orchestra | 与乐团合奏 | Играть с оркестром
+pc.canon | Canon in D | D 大调卡农 | Канон ре мажор
+pc.ode | Ode to Joy | 欢乐颂 | Ода к радости
+pc.minuet | Minuet in G | G 大调小步舞曲 | Менуэт соль мажор
+pc.prelude | Prelude in C, BWV 846 (opening) | C 大调前奏曲 BWV 846（开头） | Прелюдия до мажор, BWV 846 (начало)
+pc.suite | Cello Suite No. 1, BWV 1007 (opening) | 第一大提琴组曲 BWV 1007（开头） | Виолончельная сюита № 1, BWV 1007 (начало)
+part.Violin I | Violin I | 第一小提琴 | Скрипка I
+part.Violin II | Violin II | 第二小提琴 | Скрипка II
+part.Violin III | Violin III | 第三小提琴 | Скрипка III
+part.Viola | Viola | 中提琴 | Альт
+part.Violoncello | Cello | 大提琴 | Виолончель
+part.Harpsichord | Harpsichord | 羽管键琴 | Клавесин
+part.Right hand | Right hand | 右手 | Правая рука
+part.Left hand | Left hand | 左手 | Левая рука
+part.acc | Accompaniment | 伴奏 | Сопровождение
+st.scale | Scale | 音阶 | Гамма
+st.arp | Arpeggio | 琶音 | Арпеджио
+st.thirds | Thirds | 三度 | Терции
+sight | Sight-reading | 视奏 | Чтение с листа
+sight.hint | A new melody every time, for your instrument. | 每次生成适合您乐器的新旋律。 | Каждый раз новая мелодия для вашего инструмента.
+sight.new | New melody | 新旋律 | Новая мелодия
+lib.title | Scores | 乐谱 | Ноты
+lib.import | Add a score | 添加乐谱 | Добавить ноты
+lib.hint | MusicXML, MXL or MIDI from MuseScore, Sibelius, Finale or Dorico. | 支持 MuseScore、Sibelius、Finale、Dorico 导出的 MusicXML、MXL 或 MIDI。 | MusicXML, MXL или MIDI из MuseScore, Sibelius, Finale или Dorico.
+lib.parts | Parts: {n} | 声部：{n} | Партий: {n}
+lib.bars | {n} bars | {n} 小节 | тактов: {n}
+lib.coach | Practise with coach | 跟教练练习 | Заниматься с тренером
+lib.studies | Technical studies | 技术练习 | Технические упражнения
+lib.make | Create | 生成 | Создать
+lib.big | The file is too large. | 文件过大。 | Файл слишком большой.
+lib.bad | {f} could not be read. Export it again as MusicXML. | 无法读取 {f}。请重新导出为 MusicXML。 | Не удалось прочитать {f}. Экспортируйте его ещё раз в MusicXML.
+lib.ok | Added: {f} | 已添加：{f} | Добавлено: {f}
+lib.gone | This score is missing. | 找不到此乐谱。 | Эти ноты не найдены.
+lib.del | Delete {f}? | 删除 {f}？ | Удалить: {f}?
+lib.delhint | The score is removed from this program. Your original file is not touched. | 仅从本程序中删除，不影响原始文件。 | Ноты удалятся из программы. Исходный файл останется.
+co.section | Bars | 小节 | Такты
+co.from | First bar | 起始小节 | Первый такт
+co.to | Last bar | 结束小节 | Последний такт
+co.all | All | 全部 | Все
+co.metro | Metronome while playing | 演奏时开启节拍器 | Метроном во время игры
+co.phones | Use headphones with the metronome, so that the coach hears only you. | 使用节拍器时请戴耳机，让教练只听到您的演奏。 | С метрономом используйте наушники, чтобы тренер слышал только вас.
+co.rec | Record | 录音 | Записать
+co.ready | Play this passage | 请演奏此段 | Сыграйте этот фрагмент
+co.hint | Press the red button or Space. You hear one bar of clicks first. | 按红色按钮或空格键。先听一小节节拍。 | Нажмите красную кнопку или пробел. Сначала прозвучит такт счёта.
+co.count | Get ready | 准备 | Приготовьтесь
+co.playing | Listening | 正在聆听 | Слушаю
+co.stophint | Space stops. It also stops when you finish. | 按空格键停止，演奏结束后也会自动停止。 | Пробел останавливает. Запись остановится и сама.
+co.think | The AI coach is checking your playing | AI 教练正在分析您的演奏 | Тренер ИИ проверяет вашу игру
+co.done | Your performance | 您的演奏 | Ваше исполнение
+co.click | Click a note to hear that moment. | 点击音符可听该处的录音。 | Нажмите ноту, чтобы услышать это место.
+co.model | Hear the score | 听范奏 | Слушать ноты
+co.mine | Hear my take | 听我的录音 | Слушать себя
+co.save | Save | 保存 | Сохранить
+co.quiet | The recording is too quiet. Move closer or raise the microphone level in Windows. | 录音音量太小。请靠近麦克风，或在 Windows 中调高麦克风音量。 | Слишком тихо. Подойдите ближе или увеличьте уровень микрофона в Windows.
+co.nomatch | The recording does not match these bars, so nothing was marked. Check the piece, part and bars. | 录音与所选小节不符，未评分。请检查曲目、声部和小节。 | Запись не совпадает с этими тактами, поэтому оценки нет. Проверьте пьесу, партию и такты.
+co.empty | There are no notes in these bars. | 所选小节中没有音符。 | В этих тактах нет нот.
+co.result | Result | 结果 | Результат
+co.notes | Notes | 音符 | Ноты
+co.rhythm | Rhythm | 节奏 | Ритм
+co.tune | Intonation | 音准 | Интонация
+co.next | What to do next | 接下来练什么 | Что делать дальше
+co.try | Practise this | 练习这里 | Заниматься этим
+co.bars | Difficulty by bar | 各小节难点 | Трудности по тактам
+co.bpm | Average tempo: {n} | 平均速度：{n} | Средний темп: {n}
+co.how | How it works | 使用方法 | Как это работает
+co.howtext | Play the passage. The coach compares every note with the score: pitch, start time and intonation.\n\nUse one instrument or voice at a time, in a quiet room, about one metre from the microphone. For piano chords use the Piano room. | 演奏所选段落。教练会将每个音与乐谱比较：音高、起始时间和音准。\n\n请在安静的房间内单独演奏，距离麦克风约一米。钢琴和弦请使用“钢琴”室。 | Сыграйте фрагмент. Тренер сравнит каждую ноту с нотами: высоту, начало и интонацию.\n\nИграйте на одном инструменте в тихой комнате, примерно в метре от микрофона. Для фортепианных аккордов используйте раздел «Фортепиано».
+co.past | Earlier takes | 以往录音 | Прошлые записи
+co.barsof | bars {a}–{b} | 第 {a}–{b} 小节 | такты {a}–{b}
+co.note | Note {x} | 音符 {x} | Нота {x}
+co.got | you played {x} | 您演奏的是 {x} | вы сыграли {x}
+co.oct | right note, octave not certain | 音名正确，八度不确定 | нота верна, октава под вопросом
+co.early | {n} ms early | 早 {n} 毫秒 | раньше на {n} мс
+co.late | {n} ms late | 晚 {n} 毫秒 | позже на {n} мс
+co.cents | {n} cents | {n} 音分 | {n} центов
+lg.right | right | 正确 | верно
+lg.wrong | wrong note | 错音 | неверная нота
+lg.missed | not heard | 未听到 | не прозвучала
+lg.unsure | not certain, listen yourself | 不确定，请自行试听 | неточно, проверьте сами
+lg.time | early, late | 偏早、偏晚 | рано, поздно
+lg.tune | too high, too low | 偏高、偏低 | высоко, низко
+tip.bars | Bars {a} to {b} are the hardest. Practise them alone and more slowly. | 第 {a} 至 {b} 小节最难，请单独慢速练习。 | Труднее всего такты {a}–{b}. Играйте их отдельно и медленнее.
+tip.fast | You speed up: from {a} to {b} beats a minute. | 您越弹越快：每分钟从 {a} 拍到 {b} 拍。 | Вы ускоряете: с {a} до {b} ударов в минуту.
+tip.slow | You slow down: from {a} to {b} beats a minute. | 您越弹越慢：每分钟从 {a} 拍到 {b} 拍。 | Вы замедляете: с {a} до {b} ударов в минуту.
+tip.early | Short notes come about {n} ms early. Give them their full length. | 短音符平均提早约 {n} 毫秒，请奏足时值。 | Короткие ноты звучат раньше примерно на {n} мс. Выдерживайте их.
+tip.late | Short notes come about {n} ms late. Prepare them earlier. | 短音符平均延迟约 {n} 毫秒，请提前准备。 | Короткие ноты опаздывают примерно на {n} мс. Готовьте их раньше.
+tip.leaps | Large leaps fail most often: {p}% of them. Practise each leap slowly. | 大跳最易出错，错误率 {p}%。请慢速练习每个大跳。 | Чаще всего ошибки на широких скачках: {p}%. Учите каждый скачок медленно.
+tip.sharpall | Your instrument is about {n} cents high. Tune it first. | 您的乐器整体偏高约 {n} 音分，请先调音。 | Инструмент настроен выше примерно на {n} центов. Сначала настройте его.
+tip.flatall | Your instrument is about {n} cents low. Tune it first. | 您的乐器整体偏低约 {n} 音分，请先调音。 | Инструмент настроен ниже примерно на {n} центов. Сначала настройте его.
+tip.high | {x} is usually {n} cents high (heard {k} times). | {x} 通常偏高 {n} 音分（共 {k} 次）。 | {x} обычно выше на {n} центов (раз: {k}).
+tip.low | {x} is usually {n} cents low (heard {k} times). | {x} 通常偏低 {n} 音分（共 {k} 次）。 | {x} обычно ниже на {n} центов (раз: {k}).
+tip.extra | {n} extra notes were heard. Check fingering and open strings. | 听到 {n} 个多余的音，请检查指法和空弦。 | Лишних нот: {n}. Проверьте аппликатуру и открытые струны.
+tip.up | Very good. Try {n}% tempo. | 很好！请尝试 {n}% 速度。 | Очень хорошо. Попробуйте темп {n}%.
+tip.whole | This passage is secure. Play the whole piece. | 此段已稳固，请演奏全曲。 | Этот фрагмент освоен. Сыграйте всю пьесу.
+tip.down | Play more slowly: {n}% tempo. | 请放慢：{n}% 速度。 | Играйте медленнее: темп {n}%.
+tip.good | No clear weakness here. Work on sound and expression. | 没有明显弱点，请专注于音色与表现力。 | Явных слабых мест нет. Работайте над звуком и выразительностью.
+pn.wait | Wait for me | 等我弹对 | Ждать меня
+pn.tempo | In tempo | 按速度 | В темпе
+pn.left | Left | 左手 | Левая
+pn.right | Right | 右手 | Правая
+pn.both | Both | 双手 | Обе
+pn.again | From the start | 从头开始 | Сначала
+pn.midi | Piano connected: {x} | 已连接钢琴：{x} | Подключено: {x}
+pn.nomidi | Connect a digital piano by USB. Without one, use the mouse or the letter keys. | 请用 USB 连接数码钢琴。没有时可用鼠标或字母键弹奏。 | Подключите цифровое пианино по USB. Без него играйте мышью или буквенными клавишами.
+pn.tally | Right {a} of {b}, mistakes {c} | 正确 {a} / {b}，错误 {c} | Верно {a} из {b}, ошибок {c}
+pn.result | Result: {n} | 得分：{n} | Результат: {n}
+pn.timing | Typical timing difference: {n} ms | 节奏偏差中位数：{n} 毫秒 | Обычное отклонение: {n} мс
+gt.one | One chord | 单个和弦 | Один аккорд
+gt.prog | Progression | 和弦进行 | Последовательность
+gt.open | Open | 开放 | Открытые
+gt.barre | Barre | 横按 | Баррэ
+gt.seven | Sevenths | 七和弦 | Септаккорды
+gt.play | Play {x} | 请弹 {x} | Сыграйте {x}
+gt.hint | Strum all strings once and let them ring for a second. | 扫弦一次，让琴弦响约一秒。 | Проведите по струнам один раз и дайте им прозвучать секунду.
+gt.keep | Clean. Play it again or choose another chord. | 很干净。请再弹一次或选择其他和弦。 | Чисто. Повторите или выберите другой аккорд.
+gt.next | Go to the next chord. | 请弹下一个和弦。 | Переходите к следующему аккорду.
+gt.quiet | Too quiet to judge | 声音太小，无法判断 | Слишком тихо для оценки
+gt.closer | Play louder or move closer to the microphone. | 请弹响一些，或靠近麦克风。 | Играйте громче или ближе к микрофону.
+gt.again | Not certain. Please play it again. | 不确定，请再弹一次。 | Не уверен. Сыграйте ещё раз.
+gt.wrong | That sounded like {x} | 听起来像 {x} | Похоже на {x}
+gt.missing | Not heard: {x}. | 未听到：{x}。 | Не слышно: {x}.
+gt.extra | Also sounding: {x}. | 多余的音：{x}。 | Лишние звуки: {x}.
+gt.once | Strum once and let it ring. | 扫弦一次并让其延音。 | Один удар, дайте струнам звучать.
+gt.stats | Chord results | 和弦成绩 | Результаты
+gt.nostats | Not played yet. | 尚未弹奏。 | Ещё не играли.
+gt.change | Typical time for a change | 换和弦通常用时 | Обычное время смены
+gt.hard | Needs work | 需要练习 | Нужно повторить
+gt.nohard | Nothing yet. | 暂无。 | Пока ничего.
+gt.note | The AI judges the notes it hears. It cannot see which fingers you use. | AI 根据听到的音判断，看不到您的指法。 | ИИ оценивает звуки. Пальцев он не видит.
+or.need | This piece has only one part | 此曲只有一个声部 | В этой пьесе одна партия
+or.needhint | Add a score with several parts in the Library, or open the Canon. | 请在乐谱库中添加多声部乐谱，或打开卡农。 | Добавьте многоголосные ноты в библиотеке или откройте канон.
+or.you | You play: {x} | 您演奏：{x} | Вы играете: {x}
+or.follow | Follows me | 跟随我 | Следует за мной
+or.steady | Steady tempo | 固定速度 | Ровный темп
+or.fhint | Use headphones. Start when you like: the orchestra listens and follows your tempo. | 请戴耳机。您随时开始，乐团会聆听并跟随您的速度。 | Наденьте наушники. Начинайте, когда хотите: оркестр слушает и следует вашему темпу.
+or.shint | One bar of clicks, then everyone plays at the same tempo. | 先一小节节拍，然后全体以固定速度演奏。 | Такт счёта, затем все играют в одном темпе.
+or.start | Starting tempo | 起始速度 | Начальный темп
+or.delay | Sound delay: {n} ms | 声音延迟：{n} 毫秒 | Задержка звука: {n} мс
+or.measure | Measure | 测量 | Измерить
+or.measuring | Listening to six clicks from the loudspeaker. Please be quiet. | 正在聆听扬声器的六次响声，请保持安静。 | Слушаю шесть щелчков из динамика. Соблюдайте тишину.
+or.delayok | Delay measured: {n} ms | 已测得延迟：{n} 毫秒 | Задержка: {n} мс
+or.nodelay | The clicks were not heard clearly. Turn on the loudspeaker and try again. | 未能清楚听到响声。请打开扬声器后重试。 | Щелчки плохо слышны. Включите динамик и повторите.
+or.mixer | Balance | 音量平衡 | Баланс
+or.mute | Mute | 静音 | Без звука
+to.tuner | Tuner | 调音器 | Тюнер
+to.trace | Steadiness of your pitch over the last seconds | 最近几秒的音高稳定性 | Ровность высоты за последние секунды
+to.metro | Metronome | 节拍器 | Метроном
+to.tap | Tap tempo (T) | 点击测速 (T) | Темп нажатием (T)
+to.beats | Beats | 拍数 | Доли
+to.sub | Parts of a beat | 每拍细分 | Деление доли
+to.gap | Silent bars | 静音小节 | Беззвучные такты
+to.drone | Drone | 持续音 | Бурдон
+to.dronehint | Tune against a held fifth. | 对照持续五度调整音准。 | Настраивайтесь по выдержанной квинте.
+pr.pieces | Pieces | 曲目 | Пьесы
+pr.piece | Piece | 曲目 | Пьеса
+pr.takes | Takes | 次数 | Записи
+pr.best | Best | 最佳 | Лучший
+pr.last | Last | 最近 | Последний
+pr.none | Your results will appear here after the first take. | 首次录音后，成绩将显示在这里。 | Результаты появятся после первой записи.
+pr.days | Minutes in the last 14 days (total {n}) | 近 14 天练习分钟（总计 {n}） | Минуты за 14 дней (всего {n})
+pr.pdf | Save as PDF | 保存为 PDF | Сохранить в PDF
+
+help.find | Find in the help | 在帮助中查找 | Поиск в справке
+help.none | No chapter contains this word. | 没有章节包含该词。 | Ни одна глава не содержит этого слова.
+help.more | The same text, with pictures, is in the user manual (PDF and Word). | 带插图的相同内容见用户手册（PDF 和 Word）。 | Тот же текст с иллюстрациями есть в руководстве пользователя (PDF и Word).

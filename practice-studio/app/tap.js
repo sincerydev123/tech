@@ -1,0 +1,2 @@
+// Audio thread: passes microphone samples on in small blocks.
+registerProcessor('tap', class extends AudioWorkletProcessor { constructor() { super(); this.b = new Float32Array(256); this.n = 0; } process(i) { const c = i[0]; if (c && c.length) { const l = c[0]; for (let k = 0; k < l.length; k++) { let s = l[k]; if (c.length > 1) s = (s + c[1][k]) / 2; this.b[this.n++] = s; if (this.n === 256) { this.port.postMessage({ b: this.b, t: currentTime + (k + 1) / sampleRate }); this.b = new Float32Array(256); this.n = 0; } } } return true; } });

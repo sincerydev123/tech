@@ -1,0 +1,88 @@
+{
+  "name": "masterclass",
+  "productName": "Masterclass",
+  "version": "1.5.0",
+  "description": "Protected video lessons",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "texts": "node tools/texts.js",
+    "test": "node test/run.js",
+    "dist": "electron-builder --win --ia32",
+    "portable": "node tools/portable.js"
+  },
+  "devDependencies": {
+    "electron": "22.3.27",
+    "electron-builder": "24.13.3"
+  },
+  "author": "Masterclass",
+  "build": {
+    "appId": "local.music.masterclass",
+    "productName": "Masterclass",
+    "copyright": "Masterclass",
+    "electronDist": "node_modules/electron/dist",
+    "electronVersion": "22.3.27",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "common.js",
+      "extra.js",
+      "backdrop.js",
+      "vault.js",
+      "app/**/*"
+    ],
+    "extraFiles": [
+      {
+        "from": "Languages",
+        "to": "Languages"
+      },
+      {
+        "from": "LICENSES.txt",
+        "to": "LICENSES.txt"
+      }
+    ],
+    "electronLanguages": [
+      "en-US",
+      "zh-CN",
+      "ru"
+    ],
+    "compression": "maximum",
+    "npmRebuild": false,
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "ia32"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowElevation": true,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Masterclass",
+      "installerLanguages": [
+        "en_US",
+        "zh_CN",
+        "ru_RU"
+      ],
+      "displayLanguageSelector": true,
+      "deleteAppDataOnUninstall": false,
+      "artifactName": "Masterclass-Setup-${version}.${ext}",
+      "include": "build/installer.nsh"
+    },
+    "publish": null,
+    "afterPack": "build/harden.js"
+  }
+}

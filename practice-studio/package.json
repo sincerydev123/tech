@@ -1,0 +1,89 @@
+{
+  "name": "practice-studio",
+  "productName": "Practice Studio",
+  "version": "1.5.0",
+  "description": "AI practice coach",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "texts": "node tools/texts.js",
+    "test": "node test/run.js",
+    "dist": "electron-builder --win --ia32",
+    "portable": "node tools/portable.js"
+  },
+  "devDependencies": {
+    "electron": "22.3.27",
+    "electron-builder": "24.13.3"
+  },
+  "author": "Practice Studio",
+  "build": {
+    "appId": "local.music.practicestudio",
+    "productName": "Practice Studio",
+    "copyright": "Practice Studio",
+    "electronDist": "node_modules/electron/dist",
+    "electronVersion": "22.3.27",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "common.js",
+      "extra.js",
+      "app/**/*"
+    ],
+    "extraFiles": [
+      {
+        "from": "Languages",
+        "to": "Languages"
+      },
+      {
+        "from": "LICENSES.txt",
+        "to": "LICENSES.txt"
+      },
+      {
+        "from": "app/ai/LICENSE-basic-pitch.txt",
+        "to": "LICENSE.basic-pitch.txt"
+      }
+    ],
+    "electronLanguages": [
+      "en-US",
+      "zh-CN",
+      "ru"
+    ],
+    "compression": "maximum",
+    "npmRebuild": false,
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "ia32"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowElevation": true,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Practice Studio",
+      "installerLanguages": [
+        "en_US",
+        "zh_CN",
+        "ru_RU"
+      ],
+      "displayLanguageSelector": true,
+      "deleteAppDataOnUninstall": false,
+      "artifactName": "Practice-Studio-Setup-${version}.${ext}",
+      "include": "build/installer.nsh"
+    },
+    "publish": null
+  }
+}

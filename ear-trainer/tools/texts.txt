@@ -1,0 +1,302 @@
+# key | English | Chinese | Russian. Run "npm run texts" to write the three files in Languages.
+language | English | 中文 | Русский
+language.code | en | zh | ru
+app.name | Ear Trainer | 练耳大师 | Тренажёр слуха
+settings | Settings | 设置 | Настройки
+help | Help | 帮助 | Справка
+done | Done | 完成 | Готово
+cancel | Cancel | 取消 | Отмена
+delete | Delete | 删除 | Удалить
+error | Something went wrong: | 出现错误： | Произошла ошибка:
+points | points | 分 | очков
+saved | Saved: {f} | 已保存：{f} | Сохранено: {f}
+rank.0 | Listener | 聆听者 | Слушатель
+rank.1 | Student | 学生 | Ученик
+rank.2 | Chorister | 合唱队员 | Хорист
+rank.3 | Player | 演奏员 | Исполнитель
+rank.4 | Section leader | 声部长 | Концертмейстер группы
+rank.5 | Concertmaster | 乐团首席 | Концертмейстер оркестра
+rank.6 | Conductor | 指挥 | Дирижёр
+rank.7 | Maestro | 大师 | Маэстро
+set.language | Language | 语言 | Язык
+set.langhint | Add a language: save the language file, translate it in Notepad, then load it here. | 添加语言：保存语言文件，用记事本翻译，然后在此载入。 | Чтобы добавить язык, сохраните языковой файл, переведите его в Блокноте и загрузите здесь.
+set.langsave | Save language file | 保存语言文件 | Сохранить языковой файл
+set.langadd | Load language file | 载入语言文件 | Загрузить языковой файл
+set.langdrop | Remove this language | 移除此语言 | Удалить этот язык
+set.langok | {x}: {a} of {b} texts are translated. | {x}：已翻译 {a} / {b} 条文本。 | {x}: переведено текстов: {a} из {b}.
+set.langmarks | These lines need the same words in braces as the English text: {x} | 以下各行花括号中的词必须与英文一致：{x} | В этих строках слова в скобках должны совпадать с английскими: {x}
+set.langen | The file still says "language = English". Write the name of your language there, for example Français. | 文件中仍是“language = English”。请在此处填写您的语言名称，例如 Français。 | В файле всё ещё указано «language = English». Впишите туда название своего языка, например Français.
+set.langbad | This is not a language file of this program. | 这不是本程序的语言文件。 | Это не языковой файл этой программы.
+set.look | Appearance | 外观 | Оформление
+off | Off | 关 | Выкл
+on | On | 开 | Вкл
+set.classic | Classic | 经典 | Классика
+set.modern | Modern | 现代 | Современный
+set.fx | Sound effects | 音效 | Звуковые эффекты
+set.fxhint | Short clicks for keys and answers. | 按键和作答时的短促提示音。 | Короткие щелчки при нажатиях и ответах.
+set.music | Background music | 背景音乐 | Фоновая музыка
+set.musicnone | No music yet. Add your own files. | 尚无音乐，请添加您自己的文件。 | Музыки пока нет. Добавьте свои файлы.
+set.musicadd | Add music files | 添加音乐文件 | Добавить файлы с музыкой
+set.musichint | Plays in the foyer and in Progress. It is silent during exercises. | 在大厅和进度页播放，练习时自动静音。 | Играет в фойе и в разделе «Успехи». Во время упражнений молчит.
+set.musicok | Music files added: {n} | 已添加音乐文件：{n} | Добавлено файлов: {n}
+set.musicbad | These files cannot be played: {x} | 以下文件无法播放：{x} | Эти файлы не воспроизводятся: {x}
+set.calm | Less movement | 减少动画 | Меньше движения
+set.calmhint | Turns off moving strings and lights. | 关闭琴弦和灯光动画。 | Отключает движение струн и света.
+set.volume | Volume | 音量 | Громкость
+set.a4 | Concert pitch A4 | 标准音 A4 | Строй, ля первой октавы
+set.local | Everything stays on this computer. | 所有数据都保存在这台电脑上。 | Все данные остаются на этом компьютере.
+prof.title | Who is training? | 谁在练习？ | Кто занимается?
+prof.hint | Each student has separate results. They stay on this computer. | 每位学生的成绩分开保存，且只保存在本机。 | Результаты каждого студента хранятся отдельно и только на этом компьютере.
+prof.name | Your name | 您的姓名 | Ваше имя
+prof.add | Add | 添加 | Добавить
+prof.del | Delete {name}? | 删除 {name}？ | Удалить: {name}?
+prof.delhint | All results of this student will be deleted. This cannot be undone. | 该学生的所有成绩都将被删除，且无法恢复。 | Все результаты этого студента будут удалены. Отменить это нельзя.
+room.home | Foyer | 大厅 | Фойе
+room.iv | Intervals | 音程 | Интервалы
+room.ch | Chords | 和弦 | Аккорды
+room.md | Scales | 音阶 | Лады
+room.hm | Harmony | 和声 | Гармония
+room.dc | Dictation | 听写 | Диктант
+room.tn | Tuning | 音准 | Строй
+room.pr | Progress | 进度 | Успехи
+home.today | Questions today | 今日题数 | Вопросов сегодня
+home.run | {n} days in a row | 已连续练习 {n} 天 | Дней подряд: {n}
+home.begin | Practise tomorrow too and start a series. | 明天继续练习，开始连续记录。 | Позанимайтесь и завтра, чтобы начать серию.
+home.go | Practise: {x} | 开始练习：{x} | Заниматься: {x}
+home.why | Suggested because this is your lowest score now. | 推荐原因：这是您目前得分最低的项目。 | Предложено, потому что здесь сейчас самый низкий результат.
+home.harmony | Harmonic dictation | 和声听写 | Гармонический диктант
+home.dict | Melodic dictation | 旋律听写 | Мелодический диктант
+level | Level | 级别 | Уровень
+task | Task | 任务 | Задание
+mode | Mode | 调式 | Лад
+playing | Playing | 演奏方式 | Исполнение
+sound | Sound | 音色 | Тембр
+tempo | Tempo | 速度 | Темп
+major | major | 大调 | мажор
+minor | minor | 小调 | минор
+treble | Treble clef | 高音谱号 | Скрипичный ключ
+bass | Bass clef | 低音谱号 | Басовый ключ
+start | Start | 开始 | Начать
+replay | Play again | 再听一遍 | Повторить
+next | Next | 下一题 | Далее
+check | Check | 检查 | Проверить
+undo | Undo | 撤销 | Отменить
+session | This session | 本次练习 | Это занятие
+streak | In a row | 连续答对 | Подряд
+right | Right: {x} | 正确：{x} | Верно: {x}
+wrongis | It was: {x} | 正确答案：{x} | Правильно: {x}
+hearit | Click to hear this answer | 点击试听此答案 | Нажмите, чтобы услышать этот вариант
+hint.start | Press the play button or Space. | 点击播放按钮或按空格键。 | Нажмите кнопку воспроизведения или пробел.
+hint.keys | Space plays again. Keys 1 to 9 answer. | 空格键重播，数字键 1–9 作答。 | Пробел повторяет, клавиши 1–9 дают ответ.
+hint.next | Click any answer to compare its sound. Enter continues. | 点击任意答案可比较音响。按回车键继续。 | Нажмите любой вариант, чтобы сравнить звучание. Enter: далее.
+iv.intro | Recognise intervals | 辨认音程 | Определите интервал на слух
+iv.q | Which interval is it? | 这是什么音程？ | Какой это интервал?
+ch.intro | Recognise chords | 辨认和弦 | Определите аккорд на слух
+ch.q | Which chord is it? | 这是什么和弦？ | Какой это аккорд?
+md.intro | Recognise scales and modes | 辨认音阶与调式 | Определите лад на слух
+md.q | Which scale is it? | 这是什么音阶？ | Какой это лад?
+iv.l1 | Seconds, thirds, perfect intervals | 二度、三度与纯音程 | Секунды, терции, чистые интервалы
+iv.l2 | All intervals within an octave | 八度内的全部音程 | Все простые интервалы
+iv.l3 | Compound intervals | 复音程 | Составные интервалы
+ch.l1 | Triads | 三和弦 | Трезвучия
+ch.l2 | Inversions of triads | 三和弦转位 | Обращения трезвучий
+ch.l3 | Seventh chords | 七和弦 | Септаккорды
+ch.l4 | Inversions of seventh chords | 七和弦转位 | Обращения септаккордов
+ch.l5 | Extended and altered chords | 扩展和弦与变化和弦 | Нонаккорды и альтерации
+md.l1 | Major and the three minors | 大调与三种小调 | Мажор и три вида минора
+md.l2 | Church modes | 教会调式 | Диатонические лады
+md.l3 | Pentatonic and symmetrical | 五声与对称音阶 | Пентатоника и симметричные лады
+md.l4 | Altered and harmonic scales | 变化与和声音阶 | Альтерированные и гармонические лады
+hm.l1 | Primary chords and the submediant | 正三和弦与 vi 级 | Главные трезвучия и VI ступень
+hm.l2 | Supertonic and sixth chords | ii 级与六和弦 | II ступень и секстаккорды
+hm.l3 | Seventh chords, cadential six-four | 七和弦与终止四六和弦 | Септаккорды, кадансовый квартсекстаккорд
+hm.l4 | Secondary dominants | 副属和弦 | Побочные доминанты
+hm.l5 | Neapolitan, augmented sixths, mixture | 那不勒斯、增六和弦、调式混合 | Неаполитанский, увеличенные сексты, мажоро-минор
+dc.l1 | Steps, long notes | 级进，长时值 | Поступенно, долгие ноты
+dc.l2 | Small leaps, quarter notes | 小跳，四分音符 | Небольшие скачки, четверти
+dc.l3 | Wider leaps, dotted notes | 较大跳进，附点 | Широкие скачки, ноты с точкой
+dc.l4 | Eighth notes | 八分音符 | Восьмые
+dc.l5 | Sixteenths, syncopation, chromatic notes | 十六分音符、切分与变化音 | Шестнадцатые, синкопы, хроматизмы
+dir.asc | Up | 上行 | Вверх
+dir.desc | Down | 下行 | Вниз
+dir.harm | Together | 和声音程 | Вместе
+dir.mix | Mixed | 混合 | Вперемешку
+style.block | Together | 柱式 | Вместе
+style.arp | Broken | 分解 | По звукам
+style.both | Both | 两者 | Оба
+inst.piano | Piano | 钢琴 | Фортепиано
+inst.violin | Violin | 小提琴 | Скрипка
+inst.cello | Cello | 大提琴 | Виолончель
+inst.flute | Flute | 长笛 | Флейта
+inst.clarinet | Clarinet | 单簧管 | Кларнет
+inst.acoustic_guitar_nylon | Classical guitar | 古典吉他 | Классическая гитара
+inst.choir_aahs | Choir | 合唱 | Хор
+inst.string_ensemble_1 | String orchestra | 弦乐队 | Струнный оркестр
+iv.m2 | Minor second | 小二度 | Малая секунда
+iv.M2 | Major second | 大二度 | Большая секунда
+iv.m3 | Minor third | 小三度 | Малая терция
+iv.M3 | Major third | 大三度 | Большая терция
+iv.P4 | Perfect fourth | 纯四度 | Чистая кварта
+iv.TT | Tritone | 三全音 | Тритон
+iv.P5 | Perfect fifth | 纯五度 | Чистая квинта
+iv.m6 | Minor sixth | 小六度 | Малая секста
+iv.M6 | Major sixth | 大六度 | Большая секста
+iv.m7 | Minor seventh | 小七度 | Малая септима
+iv.M7 | Major seventh | 大七度 | Большая септима
+iv.P8 | Octave | 纯八度 | Октава
+iv.m9 | Minor ninth | 小九度 | Малая нона
+iv.M9 | Major ninth | 大九度 | Большая нона
+iv.m10 | Minor tenth | 小十度 | Малая децима
+iv.M10 | Major tenth | 大十度 | Большая децима
+iv.P11 | Perfect eleventh | 纯十一度 | Чистая ундецима
+iv.A11 | Augmented eleventh | 增十一度 | Увеличенная ундецима
+iv.P12 | Perfect twelfth | 纯十二度 | Чистая дуодецима
+iv.m13 | Minor thirteenth | 小十三度 | Малая терцдецима
+iv.M13 | Major thirteenth | 大十三度 | Большая терцдецима
+ch.maj | Major | 大三和弦 | Мажорное трезвучие
+ch.min | Minor | 小三和弦 | Минорное трезвучие
+ch.dim | Diminished | 减三和弦 | Уменьшённое трезвучие
+ch.aug | Augmented | 增三和弦 | Увеличенное трезвучие
+ch.maj7 | Major seventh | 大七和弦 | Большой мажорный септаккорд
+ch.dom7 | Dominant seventh | 属七和弦 | Малый мажорный септаккорд
+ch.min7 | Minor seventh | 小七和弦 | Малый минорный септаккорд
+ch.hdim7 | Half-diminished | 半减七和弦 | Полууменьшённый септаккорд
+ch.dim7 | Diminished seventh | 减七和弦 | Уменьшённый септаккорд
+ch.mmaj7 | Minor-major seventh | 小大七和弦 | Большой минорный септаккорд
+ch.augmaj7 | Augmented major seventh | 增大七和弦 | Большой увеличенный септаккорд
+ch.dom9 | Dominant ninth (9) | 属九和弦 (9) | Большой доминантнонаккорд (9)
+ch.dom7b9 | Dominant 7♭9 | 属七降九和弦 (7♭9) | Доминантовый 7♭9
+ch.dom7s9 | Dominant 7♯9 | 属七升九和弦 (7♯9) | Доминантовый 7♯9
+ch.maj9 | Major ninth (maj9) | 大九和弦 (maj9) | Мажорный нонаккорд (maj9)
+ch.min9 | Minor ninth (m9) | 小九和弦 (m9) | Минорный нонаккорд (m9)
+ch.dom13 | Dominant thirteenth (13) | 属十三和弦 (13) | Доминантовый терцдецимаккорд (13)
+ch.maj7s11 | Major 7♯11 | 大七升十一和弦 (maj7♯11) | Мажорный maj7♯11
+inv.1 | 1st inversion | 第一转位 | 1-е обращение
+inv.2 | 2nd inversion | 第二转位 | 2-е обращение
+inv.3 | 3rd inversion | 第三转位 | 3-е обращение
+md.major | Major | 自然大调 | Натуральный мажор
+md.natmin | Natural minor | 自然小调 | Натуральный минор
+md.harmin | Harmonic minor | 和声小调 | Гармонический минор
+md.melmin | Melodic minor | 旋律小调 | Мелодический минор
+md.dorian | Dorian | 多利亚 | Дорийский
+md.phrygian | Phrygian | 弗里几亚 | Фригийский
+md.lydian | Lydian | 利底亚 | Лидийский
+md.mixo | Mixolydian | 混合利底亚 | Миксолидийский
+md.locrian | Locrian | 洛克里亚 | Локрийский
+md.majpent | Major pentatonic | 大调五声音阶 | Мажорная пентатоника
+md.minpent | Minor pentatonic | 小调五声音阶 | Минорная пентатоника
+md.whole | Whole tone | 全音音阶 | Целотонная гамма
+md.octwh | Octatonic, tone first | 八声音阶（全半） | Тон-полутон
+md.octhw | Octatonic, semitone first | 八声音阶（半全） | Полутон-тон
+md.lyddom | Lydian dominant | 利底亚属音阶 | Лидийский доминантовый
+md.altered | Altered | 变化音阶 | Альтерированный
+md.hungmin | Hungarian minor | 匈牙利小调 | Венгерский минор
+md.harmmaj | Harmonic major | 和声大调 | Гармонический мажор
+md.phrdom | Phrygian dominant | 弗里几亚属音阶 | Фригийский доминантовый
+model.title | Your ear now | 您当前的听力 | Ваш слух сейчас
+model.mastery | Mastery of this level | 本级掌握度 | Освоение уровня
+model.weak | Practise most | 最需练习 | Нужно повторять
+model.start | Answer a few questions. The program will find what you should practise. | 先回答几道题，程序会找出您需要练习的内容。 | Ответьте на несколько вопросов, и программа найдёт, что стоит повторить.
+model.note | AI estimate of your next answer. Questions are chosen so that about three in four are right. | 由 AI 估计您下次答对的可能性。选题目标是约四分之三答对。 | Оценка ИИ: вероятность верного ответа. Вопросы подбираются так, чтобы верными были около трёх из четырёх.
+hm.prog | Chords | 和弦进行 | Аккорды
+hm.mod | Modulation | 转调 | Модуляция
+hm.len | Number of chords | 和弦数量 | Число аккордов
+hm.intro | Hear the harmony | 聆听和声 | Услышьте гармонию
+hm.q | Name the chords. Key: {key} | 写出和弦级数。调：{key} | Назовите аккорды. Тональность: {key}
+hm.modq | Where does the music go? It starts in {key} | 音乐转到哪个调？开始于 {key} | Куда модулирует музыка? Начало: {key}
+hm.modhint | Choose the degree of the new key. | 选择新调在原调中的级数。 | Выберите ступень новой тональности.
+hm.hint | The first chord is given. Click a place to hear that chord. | 已给出第一个和弦。点击格子可单独听该和弦。 | Первый аккорд дан. Нажмите ячейку, чтобы услышать аккорд отдельно.
+hm.after | Press play to hear it again with the score. Enter continues. | 点击播放可对照乐谱再听一遍。按回车键继续。 | Прослушайте ещё раз с нотами. Enter: далее.
+tn.after | Space plays it again. Enter continues. | 空格键重播，回车键继续。 | Пробел: повторить. Enter: далее.
+hm.wait | The score appears after you check. | 检查后显示乐谱。 | Ноты появятся после проверки.
+hm.about | Four-part harmony, written anew for every question. | 每道题都会生成新的四部和声。 | Четырёхголосная гармония, каждый раз новая.
+hm.score | {a} of {b} chords right | 答对 {a} / {b} 个和弦 | Верных аккордов: {a} из {b}
+hm.bass | Bass only | 只听低音 | Только бас
+deg.V | dominant | 属调 | доминанта
+deg.vi | relative minor | 关系小调 | параллельный минор
+deg.IV | subdominant | 下属调 | субдоминанта
+deg.ii | supertonic minor | 上主音小调 | II ступень
+deg.iii | mediant minor | 中音小调 | III ступень
+deg.♭VI | flat submediant | 降六级大调 | VI низкая
+deg.♭III | flat mediant | 降三级大调 | III низкая
+deg.III | relative major | 关系大调 | параллельный мажор
+deg.v | minor dominant | 属小调 | минорная доминанта
+deg.iv | subdominant | 下属小调 | субдоминанта
+deg.VI | submediant major | 六级大调 | VI ступень
+deg.VII | subtonic major | 七级大调 | VII ступень
+dc.mel | Melody | 旋律 | Мелодия
+dc.rhy | Rhythm | 节奏 | Ритм
+dc.bars | Bars | 小节数 | Такты
+dc.intro | Write what you hear | 写下您听到的旋律 | Запишите то, что слышите
+dc.q | Write the notes. Key: {key} | 写出音符。调：{key} | Запишите ноты. Тональность: {key}
+dc.about | You hear the tonic chord, one bar of clicks, then the melody. | 先听主和弦和一小节节拍，然后是旋律。 | Сначала звучит тоническое трезвучие и такт счёта, затем мелодия.
+dc.hint | Click the staff or the piano, or type C to B. Keys 1 to 5 set the length, the full stop adds a dot. | 点击五线谱或琴键，或输入 C–B。数字键 1–5 选时值，句点键加附点。 | Нажимайте на стан или клавиши либо вводите C–B. Клавиши 1–5 задают длительность, точка добавляет точку.
+dc.score | Pitches {p}%, rhythm {r}% | 音高 {p}%，节奏 {r}% | Высота {p}%, ритм {r}%
+dc.compare | Red notes differ from the melody. | 红色音符与原旋律不同。 | Красные ноты отличаются от мелодии.
+dc.solution | The melody | 原旋律 | Мелодия
+dc.plays | Heard: {n} | 已听：{n} | Прослушано: {n}
+dc.own | Play mine | 播放我的答案 | Сыграть мой ответ
+dc.full | All bars are full. | 所有小节已写满。 | Все такты заполнены.
+dc.bar | This length does not fit in the bar. | 此时值超出本小节。 | Эта длительность не помещается в такт.
+dc.up | Move the last note up | 上移最后一个音符 | Поднять последнюю ноту
+dc.down | Move the last note down | 下移最后一个音符 | Опустить последнюю ноту
+dur.4 | Whole note | 全音符 | Целая
+dur.3 | Dotted half note | 附点二分音符 | Половинная с точкой
+dur.2 | Half note | 二分音符 | Половинная
+dur.1.5 | Dotted quarter note | 附点四分音符 | Четверть с точкой
+dur.1 | Quarter note | 四分音符 | Четверть
+dur.0.75 | Dotted eighth note | 附点八分音符 | Восьмая с точкой
+dur.0.5 | Eighth note | 八分音符 | Восьмая
+dur.0.25 | Sixteenth note | 十六分音符 | Шестнадцатая
+tn.pitch | Two notes: which is higher? | 两个音：哪个更高？ | Два звука: какой выше?
+tn.P5 | Pure fifth | 纯五度（纯律） | Чистая квинта
+tn.M3 | Pure major third | 大三度（纯律） | Чистая большая терция
+tn.P4 | Pure fourth | 纯四度（纯律） | Чистая кварта
+tn.m3 | Pure minor third | 小三度（纯律） | Чистая малая терция
+tn.M6 | Pure major sixth | 大六度（纯律） | Чистая большая секста
+tn.why | String players, singers and wind players tune chords by ear. A pure interval sounds still. Out of tune, it beats. | 弦乐、声乐和管乐演奏者靠耳朵调准和弦。纯律音程听起来平稳，不准时会产生拍音。 | Струнники, певцы и духовики строят аккорды на слух. Чистый интервал звучит ровно, а фальшивый даёт биения.
+tn.intro | Train fine tuning | 训练精细音准 | Тренируйте точный строй
+tn.q | Is the second note lower or higher? | 第二个音更低还是更高？ | Второй звук ниже или выше?
+tn.qi | Is the upper note too low or too high? | 上方的音偏低还是偏高？ | Верхний звук занижен или завышен?
+tn.right | Right: {c} cents {d} | 正确：{d} {c} 音分 | Верно: на {c} цента {d}
+tn.wrong | No: {c} cents {d} | 不对：{d} {c} 音分 | Нет: на {c} цента {d}
+tn.sharp | higher | 偏高 | выше
+tn.flat | lower | 偏低 | ниже
+tn.hint | Space plays again. Key 1: lower. Key 2: higher. | 空格键重播。1：偏低，2：偏高。 | Пробел повторяет. 1: ниже, 2: выше.
+tn.pure | Hear it pure | 听准确音程 | Услышать чистый
+tn.lower | Lower | 更低 | Ниже
+tn.higher | Higher | 更高 | Выше
+tn.toolow | Too low | 偏低 | Занижен
+tn.toohigh | Too high | 偏高 | Завышен
+tn.limen | Smallest difference you hear | 您能分辨的最小差异 | Наименьшая различимая разница
+tn.cents | cents. Heard correctly about 4 times in 5. | 音分，约五次中能听对四次。 | цента. Верно примерно в 4 случаях из 5.
+tn.more | About 25 answers are needed to measure it. | 大约需要 25 次作答才能测出。 | Для измерения нужно около 25 ответов.
+tn.now | Difference now, cents | 当前差异（音分） | Разница сейчас, центы
+tn.norm | A semitone is 100 cents. Use good headphones for small differences. | 一个半音为 100 音分。分辨细微差异时请使用优质耳机。 | Полутон равен 100 центам. Для малых различий нужны хорошие наушники.
+pr.mastery | Mastery | 掌握程度 | Освоение
+pr.harp | Each string is one skill. The coloured part shows how much you have mastered. | 每根弦代表一项技能，彩色部分表示掌握程度。 | Каждая струна — отдельный навык. Цветная часть показывает, сколько освоено.
+pr.days | Last 14 days: questions and right answers | 近 14 天：题数与答对数 | Последние 14 дней: вопросы и верные ответы
+pr.confuse | Most often confused | 最常混淆 | Чаще всего путаете
+pr.noconf | No mistakes recorded yet. | 暂无错误记录。 | Ошибок пока нет.
+ex.title | Exam | 考试 | Экзамен
+ex.new | New exam | 新考试 | Новый экзамен
+ex.no | No exams yet. | 暂无考试记录。 | Экзаменов пока нет.
+ex.about | Answers are not shown until the end. The levels are those chosen in each room. | 考试结束前不显示答案。级别采用各练习室中选定的级别。 | Ответы показываются только в конце. Уровни берутся из каждого раздела.
+ex.parts | Parts | 内容 | Разделы
+ex.count | Questions | 题数 | Вопросы
+ex.start | Start exam | 开始考试 | Начать экзамен
+ex.result | Exam result | 考试结果 | Результат экзамена
+ex.part | Part | 项目 | Раздел
+ex.correct | Correct | 正确答案 | Правильно
+ex.answer | Answered | 作答 | Ответ
+ex.mistakes | Mistakes: correct answer and yours | 错误：正确答案与您的答案 | Ошибки: правильный ответ и ваш
+ex.none | No mistakes. | 没有错误。 | Без ошибок.
+ex.pdf | Save as PDF | 保存为 PDF | Сохранить в PDF
+ex.quit | Stop exam | 停止考试 | Прервать экзамен
+ex.quithint | The exam result will not be saved. | 考试成绩将不会保存。 | Результат экзамена не сохранится.
+ex.stopped | The exam was stopped. | 考试已停止。 | Экзамен прерван.
+ex.locked | This cannot be changed during an exam. | 考试期间无法更改。 | Во время экзамена это нельзя изменить.
+
+help.find | Find in the help | 在帮助中查找 | Поиск в справке
+help.none | No chapter contains this word. | 没有章节包含该词。 | Ни одна глава не содержит этого слова.
+help.more | The same text, with pictures, is in the user manual (PDF and Word). | 带插图的相同内容见用户手册（PDF 和 Word）。 | Тот же текст с иллюстрациями есть в руководстве пользователя (PDF и Word).

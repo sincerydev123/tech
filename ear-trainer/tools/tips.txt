@@ -1,0 +1,93 @@
+# Tooltips: key | English | Chinese | Russian. The program looks for tip.<room or window>.<control>[.<value>], then tip.<control>.
+tip.t.look | View: {x}. Click to change to {y}. | 外观：{x}。点击切换为{y}。 | Оформление: {x}. Нажмите, чтобы переключить на «{y}».
+tip.t.music | Background music: {x}. Click to switch it on or off. Your own music is added in Settings. | 背景音乐：{x}。点击开启或关闭。可在“设置”中添加您自己的音乐。 | Фоновая музыка: {x}. Нажмите, чтобы включить или выключить. Свою музыку можно добавить в настройках.
+tip.t.musicnone | Background music: no music yet. Click to add your own music files in Settings. | 背景音乐：尚无音乐。点击后在“设置”中添加您自己的音乐文件。 | Фоновая музыка: музыки пока нет. Нажмите, чтобы добавить свои файлы в настройках.
+tip.t.fx | Sound effects: {x}. Click to switch the short clicks for keys and answers on or off. | 音效：{x}。点击开启或关闭按键和作答时的提示音。 | Звуковые эффекты: {x}. Нажмите, чтобы включить или выключить щелчки при нажатиях и ответах.
+tip.k.settings | Language, appearance, volume, sound effects and your own background music. | 语言、外观、音量、音效以及您自己的背景音乐。 | Язык, оформление, громкость, звуковые эффекты и ваша фоновая музыка.
+tip.k.help | Explanations of every room, the keys and the AI features. Key F1. | 各房间、快捷键和 AI 功能的说明。快捷键 F1。 | Описание всех разделов, клавиш и функций ИИ. Клавиша F1.
+tip.k.profiles | Change the student, add a new one or delete one. Every student has separate results. | 切换学生、添加或删除学生。每位学生的成绩分开保存。 | Сменить студента, добавить или удалить. У каждого студента свои результаты.
+tip.set.lang | Changes the language of the whole program at once, including the window title. | 立即切换整个程序的语言，包括窗口标题。 | Сразу меняет язык всей программы, включая заголовок окна.
+tip.set.langsave | Saves the texts of this language as language-main.txt, to translate or correct them in Notepad. | 将此语言的文本保存为 language-main.txt，以便在记事本中翻译或修改。 | Сохраняет тексты этого языка в файл language-main.txt, чтобы перевести или исправить их в Блокноте.
+tip.set.langadd | Takes a translated language-main.txt into the program and switches to it. | 载入已翻译的 language-main.txt 并切换到该语言。 | Загружает переведённый файл language-main.txt и включает этот язык.
+tip.set.langdrop | Removes the language that you added. English, Chinese and Russian always stay. | 移除您添加的语言。英文、中文和俄文始终保留。 | Удаляет добавленный вами язык. Английский, китайский и русский остаются всегда.
+tip.set.look.c | Classic: walnut, brass and ivory, like a concert hall. | 经典：胡桃木、黄铜和象牙色，如同音乐厅。 | Классика: орех, латунь и слоновая кость, как в концертном зале.
+tip.set.look.g | Modern: dark glass, brushed metal and light. | 现代：深色玻璃、拉丝金属和灯光。 | Современный: тёмное стекло, матовый металл и свет.
+tip.set.calm | Turns off moving strings and lights. This also helps on slow computers. | 关闭琴弦振动和灯光动画，也有助于在较慢的电脑上运行。 | Отключает движение струн и огней. Помогает и на медленных компьютерах.
+tip.in.volume | Volume of the instruments and exercises. | 乐器和练习的音量。 | Громкость инструментов и упражнений.
+tip.in.a4 | Pitch of A4 for all sounds, from 415 Hz (Baroque) to 446 Hz. | 所有声音的 A4 音高，从 415 Hz（巴洛克）到 446 Hz。 | Высота ля первой октавы для всех звуков: от 415 Гц (барокко) до 446 Гц.
+tip.set.fx | Switches the short clicks for keys and answers on or off. | 开启或关闭按键和作答时的提示音。 | Включает или выключает щелчки при нажатиях и ответах.
+tip.in.fxVol | Volume of the sound effects. | 音效的音量。 | Громкость звуковых эффектов.
+tip.set.music | Switches your background music on or off. | 开启或关闭您的背景音乐。 | Включает или выключает вашу фоновую музыку.
+tip.in.musicVol | Volume of the background music. | 背景音乐的音量。 | Громкость фоновой музыки.
+tip.set.tune | Plays this piece now. | 立即播放这首乐曲。 | Сыграть эту пьесу сейчас.
+tip.set.tunedrop | Removes this piece from the program. Your original file stays where it was. | 从程序中移除这首乐曲。您的原始文件不受影响。 | Удаляет пьесу из программы. Ваш исходный файл остаётся на месте.
+tip.set.tuneadd | Choose MP3, M4A, AAC, WAV, OGG, OPUS or FLAC files. The program keeps its own copy. | 选择 MP3、M4A、AAC、WAV、OGG、OPUS 或 FLAC 文件。程序会保存一份副本。 | Выберите файлы MP3, M4A, AAC, WAV, OGG, OPUS или FLAC. Программа хранит свою копию.
+tip.close | Closes this window. Key Esc. | 关闭此窗口。快捷键 Esc。 | Закрыть это окно. Клавиша Esc.
+tip.prof.use | Continue as this student. | 以该学生身份继续。 | Продолжить как этот студент.
+tip.prof.del | Deletes this student and all of the student's results. | 删除该学生及其全部成绩。 | Удаляет студента и все его результаты.
+tip.prof.add | Adds a new student with the name in the field. | 用输入框中的姓名添加新学生。 | Добавляет нового студента с именем из поля.
+tip.prof.lang | Language of the program. | 程序语言。 | Язык программы.
+tip.help.topic | Opens this chapter. | 打开本章。 | Открыть эту главу.
+tip.in.hq | Type a word: only the chapters that contain it are listed, and the word is marked. | 输入词语：只列出包含该词的章节，并标出该词。 | Введите слово: останутся только главы, где оно есть, и слово будет выделено.
+tip.logo | Everything stays on this computer. | 所有数据都保存在这台电脑上。 | Все данные остаются на этом компьютере.
+tip.points | Points from right answers and series of right answers. More points give a higher rank. | 答对和连续答对可获得积分。积分越多，等级越高。 | Очки за правильные ответы и серии правильных ответов. Больше очков — выше звание.
+tip.room.home | today's questions, your mastery and a suggestion what to practise next | 今日题量、掌握程度以及下一步练习建议 | вопросы за сегодня, ваше владение и совет, что упражнять дальше
+tip.room.iv | recognise intervals up, down or together, up to two octaves | 识别上行、下行或和声音程，最远两个八度 | интервалы вверх, вниз или одновременно, до двух октав
+tip.room.ch | triads, inversions, seventh chords and extended chords | 三和弦、转位、七和弦及延伸和弦 | трезвучия, обращения, септаккорды и аккорды с надстройками
+tip.room.md | scales and modes, from major and minor to altered and symmetrical scales | 音阶与调式，从大小调到变化音阶和对称音阶 | гаммы и лады: от мажора и минора до альтерированных и симметричных
+tip.room.hm | four-part progressions and modulations | 四声部和声进行与转调 | четырёхголосные последовательности и модуляции
+tip.room.dc | write a melody or a rhythm that you hear | 听写旋律或节奏 | запись услышанной мелодии или ритма
+tip.room.tn | hear differences of a few cents, against pure intervals | 辨别几音分的音高差别和纯律音程 | различение разницы в несколько центов и чистые интервалы
+tip.room.pr | skills, days, confusions and exams | 各项技能、每日练习、易混淆项目和测验 | навыки, дни занятий, частые ошибки и экзамены
+tip.home.reco | Opens this room. The weakest skill is suggested first. | 打开该房间。最薄弱的技能会优先推荐。 | Открыть раздел. Сначала предлагается самый слабый навык.
+tip.exam | Starts a test with questions from several rooms. Answers are shown only at the end. | 开始一次包含多个房间题目的测验。答案只在结束时显示。 | Начать экзамен с вопросами из нескольких разделов. Ответы видны только в конце.
+tip.lv | Level of difficulty. Higher levels have more and closer answers. | 难度级别。级别越高，选项越多、越相近。 | Уровень сложности. На высоких уровнях больше и ближе друг к другу варианты ответа.
+tip.dir.asc | The lower note first, then the higher one. | 先低音后高音。 | Сначала нижний звук, потом верхний.
+tip.dir.desc | The higher note first, then the lower one. | 先高音后低音。 | Сначала верхний звук, потом нижний.
+tip.dir.harm | Both notes together. | 两个音同时发声。 | Оба звука одновременно.
+tip.dir.mix | Up, down and together in random order. | 上行、下行和同时随机出现。 | Вверх, вниз и одновременно в случайном порядке.
+tip.style.block | All notes of the chord together. | 和弦所有音同时发声。 | Все звуки аккорда одновременно.
+tip.style.arp | The notes one after another, from the bass up. | 从低音开始逐个发声。 | Звуки по очереди, от баса вверх.
+tip.style.both | First broken, then together. | 先分解后同时。 | Сначала по очереди, потом вместе.
+tip.ch.inst | The instrument that plays the questions. | 用于出题的乐器音色。 | Инструмент, который играет вопросы.
+tip.play | Plays the question, or plays it again. Key Space. | 播放题目或重播。快捷键：空格。 | Сыграть вопрос или повторить его. Клавиша «Пробел».
+tip.next | Next question. Key Enter. | 下一题。快捷键：回车。 | Следующий вопрос. Клавиша Enter.
+tip.ans | Your answer: click, or press its number 1 to 9. After the answer, click any button to hear how it sounds. | 您的答案：点击或按数字 1–9。作答后点击任意按钮可听其声音。 | Ваш ответ: щёлкните или нажмите цифру 1–9. После ответа любая кнопка проигрывает свой вариант.
+tip.check | Compares your answer with the right one and shows the result. Key Enter. | 将您的答案与正确答案比较并显示结果。快捷键：回车。 | Сравнить ваш ответ с правильным и показать результат. Клавиша Enter.
+tip.task.prog | Name every chord of a progression in Roman numerals. | 用罗马数字说出和声进行中的每个和弦。 | Назовите каждый аккорд последовательности римскими цифрами.
+tip.task.mod | Hear a modulation and name the new key. | 听一段转调并说出新调。 | Прослушайте модуляцию и назовите новую тональность.
+tip.mode.major | Questions in a major key. | 大调题目。 | Вопросы в мажоре.
+tip.mode.minor | Questions in a minor key. | 小调题目。 | Вопросы в миноре.
+tip.len | Number of chords in a progression. | 和声进行中的和弦数量。 | Число аккордов в последовательности.
+tip.bass | Plays only the lowest voice. That often shows the inversion. | 只播放最低声部，常可借此判断转位。 | Играет только нижний голос — так часто слышно обращение.
+tip.slot | Plays this chord alone. Before checking, a click here also removes this chord and the ones after it. | 单独播放这个和弦。检查前点击此处还会删除此和弦及其后的和弦。 | Сыграть этот аккорд отдельно. До проверки щелчок также удаляет этот и следующие аккорды.
+tip.put | Puts this chord into the next empty place. Backspace removes the last one. | 将该和弦填入下一个空位。退格键删除最后一个。 | Поставить аккорд на следующее пустое место. Backspace удаляет последний.
+tip.task.mel | Write the pitches and the lengths of a melody. | 写出旋律的音高和时值。 | Запишите высоту и длительность звуков мелодии.
+tip.task.rhy | Write only the lengths of the notes. | 只写出音符的时值。 | Запишите только длительности.
+tip.clef.treble | Melodies in the treble clef. | 高音谱号旋律。 | Мелодии в скрипичном ключе.
+tip.clef.bass | Melodies in the bass clef, played by a cello. | 低音谱号旋律，由大提琴演奏。 | Мелодии в басовом ключе, их играет виолончель.
+tip.bars | Length of the melody in bars. | 旋律长度（小节数）。 | Длина мелодии в тактах.
+tip.in.tempo | Speed of the playing in beats per minute. | 演奏速度（每分钟拍数）。 | Темп исполнения в ударах в минуту.
+tip.own | Plays what you have written, so you can compare it with the melody. | 播放您写下的内容，以便与旋律比较。 | Сыграть то, что вы записали, чтобы сравнить с мелодией.
+tip.staff | Click on a line or a space to write a note of the chosen length there. | 点击线或间，在该处写入所选时值的音符。 | Щёлкните по линейке или промежутку, чтобы записать туда ноту выбранной длительности.
+tip.dur | The length of the next note. Keys 1 to 5, full stop for a dotted note. | 下一个音符的时值。快捷键 1–5，句号为附点。 | Длительность следующей ноты. Клавиши 1–5, точка — нота с точкой.
+tip.flat | Lowers the last note by a semitone. Key minus. | 将最后一个音降低半音。快捷键：减号。 | Понизить последнюю ноту на полтона. Клавиша «минус».
+tip.sharp | Raises the last note by a semitone. Key plus. | 将最后一个音升高半音。快捷键：加号。 | Повысить последнюю ноту на полтона. Клавиша «плюс».
+tip.down | Moves the last note one step down. Ctrl with the arrow key: an octave. | 将最后一个音下移一级。Ctrl+方向键：移动八度。 | Сдвинуть последнюю ноту на ступень вниз. Ctrl со стрелкой — на октаву.
+tip.up | Moves the last note one step up. Ctrl with the arrow key: an octave. | 将最后一个音上移一级。Ctrl+方向键：移动八度。 | Сдвинуть последнюю ноту на ступень вверх. Ctrl со стрелкой — на октаву.
+tip.undo | Removes the last note. Key Backspace. | 删除最后一个音符。快捷键：退格。 | Удалить последнюю ноту. Клавиша Backspace.
+tip.pk | Writes this note. You can also use the letters C to B. | 写入这个音。也可以用字母 C 到 B。 | Записать эту ноту. Можно также клавишами C–B.
+tip.tn.task.pitch | Two single notes: is the second one higher or lower? | 两个单音：第二个音更高还是更低？ | Два отдельных звука: второй выше или ниже?
+tip.tn.task | A pure interval with one note out of tune: is it too high or too low? | 一个纯律音程中有一个音不准：偏高还是偏低？ | Чистый интервал, один звук фальшивит: он слишком высокий или низкий?
+tip.tn.pure | Plays the interval perfectly in tune, to compare. | 播放完全准确的音程以作比较。 | Сыграть идеально чистый интервал для сравнения.
+tip.tn.ans.-1 | The second note is lower, or the upper note is too low. Key 1. | 第二个音更低，或上方音偏低。快捷键 1。 | Второй звук ниже, или верхний звук занижен. Клавиша 1.
+tip.tn.ans.1 | The second note is higher, or the upper note is too high. Key 2. | 第二个音更高，或上方音偏高。快捷键 2。 | Второй звук выше, или верхний звук завышен. Клавиша 2.
+tip.pr.old | Opens the result of this exam, with all mistakes. | 打开本次测验的结果，包括所有错误。 | Открыть результат этого экзамена со всеми ошибками.
+tip.exam.kind | Include or leave out this room. The present level of each room is used. | 包含或排除该房间。使用各房间当前的级别。 | Включить или исключить раздел. Используется текущий уровень каждого раздела.
+tip.exam.n | Number of questions. | 题目数量。 | Число вопросов.
+tip.exam.go | Starts the exam. During the exam only the current question can be used. | 开始测验。测验期间只能作答当前题目。 | Начать экзамен. Во время экзамена доступен только текущий вопрос.
+tip.result.pdf | Saves this result as a PDF file, for example for your teacher. | 将结果保存为 PDF 文件，例如交给老师。 | Сохранить результат в PDF, например для преподавателя.
+tip.quit | Ends the exam now. It is not counted. | 立即结束测验，不计成绩。 | Завершить экзамен сейчас. Он не будет засчитан.
+tip.prof.name | Name of a new student, as it appears at the top of the window. | 新学生的姓名，会显示在窗口顶部。 | Имя нового студента, как оно будет показано вверху окна.
+tip.knob.down | One step less. | 减少一档。 | На один шаг меньше.
+tip.knob.up | One step more. | 增加一档。 | На один шаг больше.

@@ -1,0 +1,154 @@
+# Tooltips: key | English | Chinese | Russian. The program looks for tip.<room or window>.<control>[.<value>], then tip.<control>.
+tip.t.look | View: {x}. Click to change to {y}. | 外观：{x}。点击切换为{y}。 | Оформление: {x}. Нажмите, чтобы переключить на «{y}».
+tip.t.music | Background music: {x}. Click to switch it on or off. Your own music is added in Settings. | 背景音乐：{x}。点击开启或关闭。可在“设置”中添加您自己的音乐。 | Фоновая музыка: {x}. Нажмите, чтобы включить или выключить. Свою музыку можно добавить в настройках.
+tip.t.musicnone | Background music: no music yet. Click to add your own music files in Settings. | 背景音乐：尚无音乐。点击后在“设置”中添加您自己的音乐文件。 | Фоновая музыка: музыки пока нет. Нажмите, чтобы добавить свои файлы в настройках.
+tip.t.fx | Sound effects: {x}. Click to switch the short clicks for keys and answers on or off. | 音效：{x}。点击开启或关闭按键和作答时的提示音。 | Звуковые эффекты: {x}. Нажмите, чтобы включить или выключить щелчки при нажатиях и ответах.
+tip.k.settings | Language, appearance, volume, sound effects and your own background music. | 语言、外观、音量、音效以及您自己的背景音乐。 | Язык, оформление, громкость, звуковые эффекты и ваша фоновая музыка.
+tip.k.help | Explanations of every room and of the keys. Key F1. | 各房间和快捷键的说明。快捷键 F1。 | Описание всех разделов и клавиш. Клавиша F1.
+tip.k.profiles | Change the student, add a new one or delete one. Every student has separate results. | 切换学生、添加或删除学生。每位学生的成绩分开保存。 | Сменить студента, добавить или удалить. У каждого студента свои результаты.
+tip.set.lang | Changes the language of the whole program at once, including the window title. | 立即切换整个程序的语言，包括窗口标题。 | Сразу меняет язык всей программы, включая заголовок окна.
+tip.set.langsave | Saves the texts of this language as language-main.txt, to translate or correct them in Notepad. | 将此语言的文本保存为 language-main.txt，以便在记事本中翻译或修改。 | Сохраняет тексты этого языка в файл language-main.txt, чтобы перевести или исправить их в Блокноте.
+tip.set.langadd | Takes a translated language-main.txt into the program and switches to it. | 载入已翻译的 language-main.txt 并切换到该语言。 | Загружает переведённый файл language-main.txt и включает этот язык.
+tip.set.langdrop | Removes the language that you added. English, Chinese and Russian always stay. | 移除您添加的语言。英文、中文和俄文始终保留。 | Удаляет добавленный вами язык. Английский, китайский и русский остаются всегда.
+tip.set.look.c | Classic: walnut, brass and ivory, like a concert hall. | 经典：胡桃木、黄铜和象牙色，如同音乐厅。 | Классика: орех, латунь и слоновая кость, как в концертном зале.
+tip.set.look.g | Modern: dark glass, brushed metal and light. | 现代：深色玻璃、拉丝金属和灯光。 | Современный: тёмное стекло, матовый металл и свет.
+tip.set.calm | Turns off moving strings and lights. This also helps on slow computers. | 关闭琴弦振动和灯光动画，也有助于在较慢的电脑上运行。 | Отключает движение струн и огней. Помогает и на медленных компьютерах.
+tip.in.volume | Volume of the instruments and exercises. | 乐器和练习的音量。 | Громкость инструментов и упражнений.
+tip.in.a4 | Pitch of A4 for all sounds, from 415 Hz (Baroque) to 446 Hz. | 所有声音的 A4 音高，从 415 Hz（巴洛克）到 446 Hz。 | Высота ля первой октавы для всех звуков: от 415 Гц (барокко) до 446 Гц.
+tip.set.fx | Switches the short clicks for keys and answers on or off. | 开启或关闭按键和作答时的提示音。 | Включает или выключает щелчки при нажатиях и ответах.
+tip.in.fxVol | Volume of the sound effects. | 音效的音量。 | Громкость звуковых эффектов.
+tip.set.music | Switches your background music on or off. | 开启或关闭您的背景音乐。 | Включает или выключает вашу фоновую музыку.
+tip.in.musicVol | Volume of the background music. | 背景音乐的音量。 | Громкость фоновой музыки.
+tip.set.tune | Plays this piece now. | 立即播放这首乐曲。 | Сыграть эту пьесу сейчас.
+tip.set.tunedrop | Removes this piece from the program. Your original file stays where it was. | 从程序中移除这首乐曲。您的原始文件不受影响。 | Удаляет пьесу из программы. Ваш исходный файл остаётся на месте.
+tip.set.tuneadd | Choose MP3, M4A, AAC, WAV, OGG, OPUS or FLAC files. The program keeps its own copy. | 选择 MP3、M4A、AAC、WAV、OGG、OPUS 或 FLAC 文件。程序会保存一份副本。 | Выберите файлы MP3, M4A, AAC, WAV, OGG, OPUS или FLAC. Программа хранит свою копию.
+tip.close | Closes this window. Key Esc. | 关闭此窗口。快捷键 Esc。 | Закрыть это окно. Клавиша Esc.
+tip.prof.use | Continue as this student. | 以该学生身份继续。 | Продолжить как этот студент.
+tip.prof.del | Deletes this student and all of the student's results. | 删除该学生及其全部成绩。 | Удаляет студента и все его результаты.
+tip.prof.add | Adds a new student with the name in the field. | 用输入框中的姓名添加新学生。 | Добавляет нового студента с именем из поля.
+tip.prof.lang | Language of the program. | 程序语言。 | Язык программы.
+tip.help.topic | Opens this chapter. | 打开本章。 | Открыть эту главу.
+tip.in.hq | Type a word: only the chapters that contain it are listed, and the word is marked. | 输入词语：只列出包含该词的章节，并标出该词。 | Введите слово: останутся только главы, где оно есть, и слово будет выделено.
+tip.logo | Everything stays on this computer. | 所有数据都保存在这台电脑上。 | Все данные остаются на этом компьютере.
+tip.room.tea | sign in as the teacher, or set up the teacher's password | 以教师身份登录，或设置教师密码 | вход для преподавателя или создание пароля
+tip.room.stu | sign in with your personal student code | 用个人学生码登录 | вход по личному коду студента
+tip.room.imp | open a course file (.mclass) from your teacher | 打开老师给的课程文件（.mclass） | открыть файл курса (.mclass) от преподавателя
+tip.room.home | continue where you stopped, and your courses | 从上次停止处继续，以及您的课程 | продолжить с места остановки, ваши курсы
+tip.room.lib | all courses as cards | 以卡片显示所有课程 | все курсы в виде карточек
+tip.room.les | watch and listen: speed, repeat, frames, mirror, subtitles and notes | 观看和聆听：变速、循环、逐帧、镜像、字幕和笔记 | смотреть и слушать: скорость, повтор, кадры, зеркало, субтитры и заметки
+tip.room.nts | all your notes, with the place where you wrote them | 您的所有笔记及其位置 | все ваши заметки с местом, где они сделаны
+tip.room.find | search titles, spoken words, documents and notes | 搜索标题、讲解内容、文档和笔记 | поиск по названиям, сказанным словам, документам и заметкам
+tip.room.desk | build courses: chapters, sections, files, quizzes and subtitles | 制作课程：章、节、文件、测验和字幕 | создание курсов: главы, разделы, файлы, тесты и субтитры
+tip.room.stus | students, their codes and the course file | 学生、学生码和课程文件 | студенты, их коды и файл курса
+tip.room.res | progress of the students and the passages they replay most | 学生进度以及他们最常重放的片段 | успехи студентов и места, которые они чаще всего повторяют
+tip.room.my | your progress and the result file for your teacher | 您的进度以及交给老师的成绩文件 | ваши успехи и файл результатов для преподавателя
+tip.tea.signin | Opens your lessons with the password. Key Enter. | 用密码打开您的课程。快捷键：回车。 | Открыть уроки паролем. Клавиша Enter.
+tip.tea.forgot | Sets a new password with the recovery key. | 用恢复密钥设置新密码。 | Задать новый пароль с помощью ключа восстановления.
+tip.tea.create | Creates the encrypted library. The password needs at least 8 characters. | 创建加密课程库。密码至少 8 个字符。 | Создать зашифрованную библиотеку. Пароль не короче 8 символов.
+tip.stu.code | Opens the course with your personal code. | 用您的个人码打开课程。 | Открыть курс по вашему личному коду.
+tip.stu.toimp | Opens a course file from your teacher first. | 先打开老师给的课程文件。 | Сначала открыть файл курса от преподавателя.
+tip.imp.pick | Choose the .mclass file. A new version of a course replaces the old one; your progress stays. | 选择 .mclass 文件。课程新版本会替换旧版本，您的进度保留。 | Выберите файл .mclass. Новая версия курса заменит старую, ваши успехи сохранятся.
+tip.home.cont | Opens the lesson where you stopped, at the same place. | 在上次停止处打开课程。 | Открыть урок на месте, где вы остановились.
+tip.home.first | Opens this course. | 打开该课程。 | Открыть курс.
+tip.home.go | Opens this room. | 打开该房间。 | Открыть этот раздел.
+tip.newc | Creates a new course: title, instrument and author. | 新建课程：标题、乐器和作者。 | Создать курс: название, инструмент и автор.
+tip.lib.inst | Shows only the courses for this instrument. | 只显示该乐器的课程。 | Показать курсы только для этого инструмента.
+tip.lib.open | Opens this course. | 打开该课程。 | Открыть курс.
+tip.les.play | Play or pause. Key Space. | 播放或暂停。快捷键：空格。 | Воспроизвести или пауза. Клавиша «Пробел».
+tip.les.stop | Stops and goes back to the beginning. | 停止并回到开头。 | Остановить и вернуться к началу.
+tip.les.by.-10 | 10 seconds back. The arrow keys move 5 seconds. | 后退 10 秒。方向键移动 5 秒。 | Назад на 10 секунд. Стрелки — на 5 секунд.
+tip.les.by.10 | 10 seconds forward. The arrow keys move 5 seconds. | 前进 10 秒。方向键移动 5 秒。 | Вперёд на 10 секунд. Стрелки — на 5 секунд.
+tip.les.frame.-1 | One picture back, to study a movement. Key comma. | 后退一帧，用于观察动作。快捷键：逗号。 | Кадр назад, чтобы разобрать движение. Клавиша «запятая».
+tip.les.frame.1 | One picture forward. Key full stop. | 前进一帧。快捷键：句号。 | Кадр вперёд. Клавиша «точка».
+tip.les.ab.0 | Start of a passage to repeat. Key A. | 循环片段的起点。快捷键 A。 | Начало повторяемого отрывка. Клавиша A.
+tip.les.ab.1 | End of the passage. It then repeats until you stop it. Key B. | 循环片段的终点，之后会一直重复。快捷键 B。 | Конец отрывка. Он повторяется, пока вы не остановите. Клавиша B.
+tip.les.noab | Stops repeating the passage. Key backslash. | 停止循环片段。快捷键：反斜杠。 | Прекратить повтор отрывка. Клавиша «\».
+tip.les.subs | Subtitles on or off. Key S. | 开启或关闭字幕。快捷键 S。 | Субтитры вкл. или выкл. Клавиша S.
+tip.les.mirror | Your camera as a mirror beside the video, to compare your posture. Nothing is recorded. Key M. | 将摄像头作为镜子显示在视频旁，以对比姿势。不会录制。快捷键 M。 | Камера как зеркало рядом с видео, чтобы сравнить постановку. Ничего не записывается. Клавиша M.
+tip.les.full | Full screen. Key F, Esc returns. | 全屏。快捷键 F，Esc 返回。 | Во весь экран. Клавиша F, Esc — назад.
+tip.les.zoom | Zoom. Keys plus and minus. | 缩放。快捷键：加号和减号。 | Масштаб. Клавиши «плюс» и «минус».
+tip.les.fit | Fits the picture into the window. | 使图片适合窗口。 | Вписать картинку в окно.
+tip.les.turn | Turns the picture by 90 degrees. | 将图片旋转 90 度。 | Повернуть картинку на 90 градусов.
+tip.les.page.-1 | Previous page. Key Page Up. | 上一页。快捷键 Page Up。 | Предыдущая страница. Клавиша Page Up.
+tip.les.page.1 | Next page. Key Page Down. | 下一页。快捷键 Page Down。 | Следующая страница. Клавиша Page Down.
+tip.les.pfind | Finds the word in this document. Click again for the next place. | 在此文档中查找该词。再次点击查找下一处。 | Найти слово в документе. Повторный щелчок — следующее место.
+tip.les.in.seek | Position in the lesson. Marks show your notes and the repeated passage. | 课程中的位置。标记表示您的笔记和循环片段。 | Место в уроке. Отметки — ваши заметки и повторяемый отрывок.
+tip.les.in.rate | Speed from 0.4 to 1.6 without changing the pitch. Drag the knob up or down, or use the mouse wheel. Double-click: normal speed. Keys plus and minus. | 变速 0.4–1.6 倍且不改变音高。上下拖动旋钮或滚动鼠标滚轮。双击：恢复正常速度。快捷键：加号和减号。 | Скорость от 0,4 до 1,6 без изменения высоты. Потяните ручку вверх или вниз или прокрутите колёсико мыши. Двойной щелчок — обычная скорость. Клавиши «плюс» и «минус».
+tip.les.in.vol | Volume of the lesson. Drag the knob up or down, or use the mouse wheel. Double-click: 80 %. Arrow keys up and down. | 课程音量。上下拖动旋钮或滚动鼠标滚轮。双击：80%。上下方向键。 | Громкость урока. Потяните ручку вверх или вниз или прокрутите колёсико мыши. Двойной щелчок — 80 %. Стрелки вверх и вниз.
+tip.les.tab.out | Chapters, sections and files of the course. | 课程的章、节和文件。 | Главы, разделы и файлы курса.
+tip.les.tab.sub | The spoken text with times. Click a line to go there. | 带时间的讲解文本。点击某行即跳转。 | Сказанный текст со временем. Щелчок по строке — переход туда.
+tip.les.tab.nts | Your notes for this file. Key N writes a new note. | 您在此文件中的笔记。快捷键 N 新建笔记。 | Ваши заметки к этому файлу. Клавиша N — новая заметка.
+tip.les.lib | Opens the course library. | 打开课程库。 | Открыть библиотеку курсов.
+tip.les.chap.-1 | Previous chapter. | 上一章。 | Предыдущая глава.
+tip.les.chap.1 | Next chapter. | 下一章。 | Следующая глава.
+tip.les.sec | Opens this section. A closed section opens when the one before is finished. | 打开该节。锁定的节在前一节完成后开放。 | Открыть раздел. Закрытый раздел откроется, когда пройден предыдущий.
+tip.les.item | Opens this file. A tick means: finished. | 打开该文件。对勾表示已完成。 | Открыть файл. Галочка — пройдено.
+tip.les.quiz | Answers the questions of this section. The best result counts. | 回答本节的测验题。以最好成绩为准。 | Ответить на вопросы раздела. Засчитывается лучший результат.
+tip.les.line | Goes to this line in the video. | 跳到视频中的这一行。 | Перейти к этой строке в видео.
+tip.les.note | Saves the note at the present time or page. Key Enter. | 在当前时间或页面保存笔记。快捷键：回车。 | Сохранить заметку в текущем месте. Клавиша Enter.
+tip.delnote | Deletes this note. | 删除这条笔记。 | Удалить заметку.
+tip.les.jump | Goes to the place of this note. | 跳到该笔记的位置。 | Перейти к месту заметки.
+tip.nts.jump | Opens the lesson at the place of this note. | 在该笔记的位置打开课程。 | Открыть урок на месте заметки.
+tip.nts.del | Deletes this note. | 删除这条笔记。 | Удалить заметку.
+tip.nts.print | Saves all notes as a PDF file. | 将所有笔记保存为 PDF 文件。 | Сохранить все заметки в PDF.
+tip.find.in.fq | Type one or more words. Spelling mistakes and word forms are tolerated. | 输入一个或多个词。允许拼写错误和词形变化。 | Введите одно или несколько слов. Опечатки и формы слов допускаются.
+tip.find.hit | Opens the lesson at this place. | 在此位置打开课程。 | Открыть урок на этом месте.
+tip.ch.course | The course to work on. | 要编辑的课程。 | Курс, с которым вы работаете.
+tip.desk.editc | Changes title, instrument and author of the course. | 修改课程的标题、乐器和作者。 | Изменить название, инструмент и автора курса.
+tip.desk.delc | Deletes the course with all of its files. | 删除课程及其所有文件。 | Удалить курс со всеми файлами.
+tip.desk.sel | Selects this chapter or section. | 选择该章或该节。 | Выбрать эту главу или раздел.
+tip.desk.addch | Adds a chapter at the end. | 在末尾添加一章。 | Добавить главу в конце.
+tip.desk.addse | Adds a section to the selected chapter. | 在所选章中添加一节。 | Добавить раздел в выбранную главу.
+tip.desk.ren | Changes the name and the description. | 修改名称和说明。 | Изменить название и описание.
+tip.desk.mv.-1 | Moves the selected chapter or section up. | 将所选章或节上移。 | Переместить выбранную главу или раздел вверх.
+tip.desk.mv.1 | Moves the selected chapter or section down. | 将所选章或节下移。 | Переместить выбранную главу или раздел вниз.
+tip.desk.del | Deletes the selected chapter or section with its files. | 删除所选章或节及其文件。 | Удалить выбранную главу или раздел с файлами.
+tip.desk.add | Adds video, sound, pictures, PDF or Word files. They are encrypted while they are copied. | 添加视频、音频、图片、PDF 或 Word 文件。复制时即被加密。 | Добавить видео, звук, картинки, PDF или Word. Файлы шифруются при копировании.
+tip.desk.see | Opens the file as the students see it. | 以学生看到的样子打开文件。 | Открыть файл так, как его видят студенты.
+tip.desk.iren | Renames the file in the course. | 在课程中重命名该文件。 | Переименовать файл в курсе.
+tip.desk.iup | Moves the file up. | 将文件上移。 | Переместить файл вверх.
+tip.desk.idel | Deletes the file from the course. | 从课程中删除该文件。 | Удалить файл из курса.
+tip.desk.lock | Opens this section only after the one before is finished and its quiz is passed. | 只有在前一节完成且测验通过后才开放本节。 | Открывать раздел только после прохождения предыдущего и его теста.
+tip.desk.quiz | Writes or changes the quiz of this section. | 编写或修改本节的测验。 | Создать или изменить тест раздела.
+tip.desk.subs | Adds subtitles from an .srt or .vtt file in any language. After that: check and approve them. | 从任意语言的 .srt 或 .vtt 文件添加字幕，之后请检查并批准。 | Добавить субтитры из файла .srt или .vtt на любом языке. Затем проверьте и одобрите их.
+tip.stus.cards | Saves the codes of all students as cards in a PDF file, to print and cut. | 将所有学生码保存为 PDF 卡片，便于打印裁剪。 | Сохранить коды всех студентов карточками в PDF для печати.
+tip.stus.exp | Makes one encrypted course file (.mclass) for all students of this course. | 为该课程的所有学生生成一个加密课程文件（.mclass）。 | Создать один зашифрованный файл курса (.mclass) для всех студентов.
+tip.stus.add | Adds the student. A personal code is made at once. Key Enter. | 添加学生并立即生成个人码。快捷键：回车。 | Добавить студента. Личный код создаётся сразу. Клавиша Enter.
+tip.stus.date | Changes the last day on which this student can open the course. | 修改该学生能打开课程的最后日期。 | Изменить последний день, когда студент может открыть курс.
+tip.stus.del | Removes the student. The next course file no longer opens with this code. | 移除该学生。新的课程文件将不能再用此码打开。 | Удалить студента. Новый файл курса больше не откроется с этим кодом.
+tip.res.pdf | Saves the table as a PDF file. | 将表格保存为 PDF 文件。 | Сохранить таблицу в PDF.
+tip.res.imp | Reads the result files (.mresult) that the students gave you. | 读取学生交来的成绩文件（.mresult）。 | Прочитать файлы результатов (.mresult) от студентов.
+tip.res.who | Shows the replayed passages of this student only. Click again for all. | 只显示该学生重放的片段。再次点击显示全部。 | Показать повторы только этого студента. Повторный щелчок — всех.
+tip.peak | Opens the lesson at the passage that was replayed most. | 在重放最多的片段处打开课程。 | Открыть урок на самом часто повторяемом месте.
+tip.my.send | Saves your result file (.mresult). Give it to your teacher. | 保存您的成绩文件（.mresult），交给老师。 | Сохранить файл результатов (.mresult) для преподавателя.
+tip.out | Signs out and locks the lessons. | 退出并锁定课程。 | Выйти и закрыть доступ к урокам.
+tip.set.mvlib | Moves the encrypted lessons to another folder or disk. | 将加密课程移到其他文件夹或磁盘。 | Перенести зашифрованные уроки в другую папку или на другой диск.
+tip.set.newpw | Sets a new teacher password. | 设置新的教师密码。 | Задать новый пароль преподавателя.
+tip.set.share | Allows screen sharing in video meetings until you sign out. The protection against screen recording is off during this time. | 在退出前允许视频会议共享屏幕，在此期间防录屏保护关闭。 | Разрешить показ экрана в видеовстречах до выхода. На это время защита от записи экрана отключена.
+tip.set.in.volume | Volume of the lessons. | 课程音量。 | Громкость уроков.
+tip.rec.print | Saves the recovery key as a PDF file. Keep it away from this computer. | 将恢复密钥保存为 PDF 文件，请保存在这台电脑之外。 | Сохранить ключ восстановления в PDF. Храните его не на этом компьютере.
+tip.rec.ok | Continue. Works only after the key is saved as a PDF file. | 继续。只有将密钥存为 PDF 文件后才能使用。 | Продолжить. Доступно только после сохранения ключа в PDF.
+tip.forgot.ok | Sets the new password and signs in. | 设置新密码并登录。 | Задать новый пароль и войти.
+tip.work.stop | Stops the work. Nothing is lost. | 停止此项工作，不会丢失任何内容。 | Остановить работу. Ничего не потеряется.
+tip.quiz.pick | Choose this answer. | 选择该答案。 | Выбрать этот ответ.
+tip.quiz.back | Previous question. | 上一题。 | Предыдущий вопрос.
+tip.quiz.fwd | Next question. | 下一题。 | Следующий вопрос.
+tip.quiz.fin | Ends the quiz and shows the result. | 结束测验并显示结果。 | Завершить тест и показать результат.
+tip.qedit.to | Opens this question. | 打开该题。 | Открыть этот вопрос.
+tip.qedit.more | Adds a question. | 添加一道题。 | Добавить вопрос.
+tip.qedit.ok | Marks this answer as the right one. | 将该答案标为正确答案。 | Отметить этот ответ как правильный.
+tip.qedit.del | Deletes this question. | 删除该题。 | Удалить вопрос.
+tip.qedit.save | Saves the quiz. | 保存测验。 | Сохранить тест.
+tip.subedit.hear | Plays this line. | 播放这一行。 | Прослушать эту строку.
+tip.subedit.ins | Adds an empty line after this one. | 在此行后插入空行。 | Добавить пустую строку после этой.
+tip.subedit.del | Deletes this line. | 删除这一行。 | Удалить строку.
+tip.subedit.pg | Other lines. | 其他行。 | Другие строки.
+tip.subedit.again | Replaces the subtitles with another file. Your corrections are lost. | 用其他文件替换字幕，您的修改将丢失。 | Заменить субтитры другим файлом. Ваши исправления пропадут.
+tip.subedit.keep | Saves your corrections. Students do not see the subtitles yet. | 保存您的修改。学生暂时看不到字幕。 | Сохранить исправления. Студенты пока не видят субтитры.
+tip.subedit.okay | Saves and shows the subtitles to the students. | 保存并向学生显示字幕。 | Сохранить и показать субтитры студентам.
+tip.box.ok | Saves. Key Enter. | 保存。快捷键：回车。 | Сохранить. Клавиша Enter.
+tip.prof.name | Name of a new student, as it appears at the top of the window. | 新学生的姓名，会显示在窗口顶部。 | Имя нового студента, как оно будет показано вверху окна.
+tip.stus.sn | Name of the new student. It also moves over the lessons on the student's screen. | 新学生的姓名，也会在学生的课程画面上移动显示。 | Имя нового студента. Оно также движется поверх уроков на экране студента.
+tip.stus.sd | Optional: the last day on which the student can open the course. Leave empty for no limit. | 可选：学生可以打开课程的最后一天。留空表示不限。 | Необязательно: последний день, когда студент может открыть курс. Оставьте пустым, чтобы не ограничивать.
+tip.knob.down | One step less. | 减少一档。 | На один шаг меньше.
+tip.knob.up | One step more. | 增加一档。 | На один шаг больше.

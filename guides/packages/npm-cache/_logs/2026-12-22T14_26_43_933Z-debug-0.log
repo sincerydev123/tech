@@ -1,0 +1,48 @@
+0 verbose cli C:\Users\1\AppData\Local\Author Software\nvm\installs\v24.18.0\node.exe C:\Users\1\AppData\Local\Author Software\nvm\installs\v24.18.0\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.16.0
+2 info using node@v24.18.0
+3 silly config load:file:C:\Users\1\AppData\Local\Author Software\nvm\installs\v24.18.0\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\1\AppData\Local\Temp\claude\s\898102469222\scratchpad\oc-guides\.npmrc
+5 silly config load:file:C:\Users\1\.npmrc
+6 silly config load:file:C:\Users\1\AppData\Local\Author Software\nvm\installs\v24.18.0\etc\npmrc
+7 verbose title npm ci
+8 verbose argv "ci" "--cache" "C:/Users/1/Documents/music1/guides/offline/npm-cache" "--ignore-scripts" "--no-audit" "--no-fund"
+9 verbose logfile logs-max:10 dir:C:\Users\1\Documents\music1\guides\offline\npm-cache\_logs\2026-12-22T14_26_43_933Z-
+10 verbose logfile C:\Users\1\Documents\music1\guides\offline\npm-cache\_logs\2026-12-22T14_26_43_933Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+14 silly idealTree buildDeps
+15 silly reify moves {}
+16 http cache nanoid@https://registry.npmjs.org/nanoid/-/nanoid-6.0.2.tgz 1ms (cache hit)
+17 http cache undici-types@https://registry.npmjs.org/undici-types/-/undici-types-8.9.0.tgz 0ms (cache hit)
+18 http cache fflate@https://registry.npmjs.org/fflate/-/fflate-0.8.4.tgz 0ms (cache hit)
+19 http cache @types/node@https://registry.npmjs.org/@types/node/-/node-26.6.12.tgz 0ms (cache hit)
+20 http cache docx@https://registry.npmjs.org/docx/-/docx-9.19.0.tgz 0ms (cache hit)
+21 silly tarball no local data for nanoid@https://registry.npmjs.org/nanoid/-/nanoid-6.0.2.tgz. Extracting by manifest.
+22 silly tarball no local data for undici-types@https://registry.npmjs.org/undici-types/-/undici-types-8.9.0.tgz. Extracting by manifest.
+23 silly tarball no local data for fflate@https://registry.npmjs.org/fflate/-/fflate-0.8.4.tgz. Extracting by manifest.
+24 silly tarball no local data for @types/node@https://registry.npmjs.org/@types/node/-/node-26.6.12.tgz. Extracting by manifest.
+25 silly tarball no local data for docx@https://registry.npmjs.org/docx/-/docx-9.19.0.tgz. Extracting by manifest.
+26 http fetch GET 200 https://registry.npmjs.org/nanoid/-/nanoid-6.0.2.tgz 3950ms (cache miss)
+27 http fetch GET 200 https://registry.npmjs.org/undici-types/-/undici-types-8.9.0.tgz 5160ms (cache miss)
+28 http fetch GET 200 https://registry.npmjs.org/fflate/-/fflate-0.8.4.tgz 5738ms (cache miss)
+29 http fetch GET 200 https://registry.npmjs.org/npm 7872ms
+30 http fetch GET 200 https://registry.npmjs.org/@types/node/-/node-26.6.12.tgz 9818ms (cache miss)
+31 http fetch GET 200 https://registry.npmjs.org/docx/-/docx-9.19.0.tgz 28280ms (cache miss)
+32 silly ADD node_modules/undici-types
+33 silly ADD node_modules/nanoid
+34 silly ADD node_modules/fflate
+35 silly ADD node_modules/docx
+36 silly ADD node_modules/@types/node
+37 verbose cwd C:\Users\1\AppData\Local\Temp\claude\s\898102469222\scratchpad\oc-guides
+38 verbose os Windows_NT 10.0.26200
+39 verbose node v24.18.0
+40 verbose npm  v11.16.0
+41 notice
+41 notice New major version of npm available! 11.16.0 -> 12.2.3
+41 notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+41 notice To update run: npm install -g npm@12.2.3
+41 notice  { force: true, Symbol(proc-log.meta): true }
+42 verbose exit 0
+43 info ok
