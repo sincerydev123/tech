@@ -4,3 +4,7 @@ https://github.com/sincerydev123/tech/releases/download/tool-2-1.5.0/tool-2-1.5.
 https://github.com/sincerydev123/tech/releases/download/tool-2-source-1.5.0/tool-2-1.5.0-source.zip
 https://github.com/sincerydev123/tech/releases/download/tool-3-1.5.0/tool-3-1.5.0-program.zip
 https://github.com/sincerydev123/tech/releases/download/tool-3-source-1.5.0/tool-3-1.5.0-source.zip
+https://github.com/sincerydev123/tech/releases/download/biotech_data/biotech_data.zip
+https://github.com/sincerydev123/tech/releases/download/dell_xps/dell_xps.zip
+https://github.com/sincerydev123/tech/releases/download/machine_data/machine_data.zip
+https://github.com/sincerydev123/tech/releases/download/software/software.zip
