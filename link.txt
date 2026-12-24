@@ -8,3 +8,4 @@ https://github.com/sincerydev123/tech/releases/download/biotech_data/biotech_dat
 https://github.com/sincerydev123/tech/releases/download/dell_xps/dell_xps.zip
 https://github.com/sincerydev123/tech/releases/download/machine_data/machine_data.zip
 https://github.com/sincerydev123/tech/releases/download/software/software.zip
+https://github.com/sincerydev123/tech/releases/download/vector/vector.zip
